@@ -1,0 +1,22 @@
+{
+  "name": "marketing",
+  "version": "0.2.0",
+  "description": "Audit how your product sells, research competitors and costs, propose optimal prices and an approval-gated plan built on behavioral-pricing principles, then execute it through Stripe, Shopify or code edits. Includes agency-grade brand analysis, Instagram selling strategy and production-ready post scripts.",
+  "author": {
+    "name": "VincentRiga",
+    "url": "https://github.com/VincentRiga"
+  },
+  "keywords": [
+    "marketing",
+    "pricing",
+    "conversion",
+    "stripe",
+    "shopify",
+    "copywriting",
+    "behavioral-economics",
+    "social-media",
+    "instagram",
+    "content"
+  ],
+  "license": "MIT"
+}

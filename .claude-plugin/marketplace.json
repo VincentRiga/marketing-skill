@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "marketing-skill",
+  "description": "Turn the way you sell today into a revenue machine: audit, competitor and cost research, pricing, an approval-gated plan, then execution through Stripe/Shopify.",
+  "owner": {
+    "name": "VincentRiga",
+    "url": "https://github.com/VincentRiga"
+  },
+  "plugins": [
+    {
+      "name": "marketing",
+      "description": "Behavioral-pricing, conversion and social selling pack: pricing, approval-gated plans, brand analysis and agency-grade Instagram scripts, with guardrails.",
+      "source": "./plugins/marketing",
+      "category": "productivity"
+    }
+  ]
+}

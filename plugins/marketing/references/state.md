@@ -1,0 +1,21 @@
+# Project state: the `.marketing/` folder
+
+All commands share state through a `.marketing/` folder at the root of the user's project, so every command can run on its own and pick up where the last one stopped. Create it on first use. Suggest adding it to `.gitignore` if it holds cost data the user doesn't want committed (ask; don't decide for them).
+
+| File | Written by | Contents |
+|---|---|---|
+| `profile.md` | audit, costs | What is sold, to whom, B2C/B2B, markets and currencies (for guardrails), business model, current prices, sales channels, detected connectors, Stripe mode |
+| `audit.md` | audit | Touchpoint inventory and principle findings |
+| `competitors.md` | competitors | Competitor table: name, URL, tier, raw price, normalized monthly price, what's included, **source URL and fetch date for every price** |
+| `costs.json` | costs | Inputs for `pricing-math.md`, each with `value`, `unit`, `source` (`user`, `stripe`, `shopify`, `estimate`) |
+| `pricing.md` | pricing | Floor, market band, positioning, proposed price set with the math |
+| `MARKETING_PLAN.md` | plan, auto | The plan (see `plan-template.md`), with an approval checkbox per line |
+| `log.md` | apply | Append-only log of every write, with IDs and rollback steps |
+| `results.md` | measure | Baseline vs after, per plan line |
+| `debate/` | auto | Agent proposals and critiques, kept for transparency |
+| `brand.md` | brand | Positioning, personas, voice, visual identity, proof bank, offer map, pillars, account diagnosis |
+| `social/platform-specs.md` | social, post | Current platform specs with source URLs and fetch dates |
+| `social/strategy.md` | social | Funnel mix, pillars × funnel, principles for posts, cadence, conversion paths, content plan |
+| `social/posts/<post-id>.md` | post | Brief, final script, caption, hook variants, QA summary |
+
+Before writing a file that exists, read it and update it; don't silently overwrite previous findings. Dates are absolute (YYYY-MM-DD).
