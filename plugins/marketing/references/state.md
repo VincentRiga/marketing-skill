@@ -17,5 +17,8 @@ All commands share state through a `.marketing/` folder at the root of the user'
 | `social/platform-specs.md` | social, post | Current platform specs with source URLs and fetch dates |
 | `social/strategy.md` | social | Funnel mix, pillars × funnel, principles for posts, cadence, conversion paths, content plan |
 | `social/posts/<post-id>.md` | post | Brief, final script, caption, hook variants, QA summary |
+| `branding.md` | branding | Visual identity summary, design tokens (YAML), issues, missing assets |
+| `branding/screenshots/` | branding | Page screenshots used in the audit |
+| `creative/<date>-<slug>/` | brandcreate | Final graphics, editable sources, brief with alt text and cost |
 
 Before writing a file that exists, read it and update it; don't silently overwrite previous findings. Dates are absolute (YYYY-MM-DD).

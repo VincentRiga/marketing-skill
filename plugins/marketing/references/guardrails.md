@@ -23,7 +23,7 @@ This is not legal advice. Rules depend on jurisdiction. Name the risk, point to 
 
 When unsure, pick the strictest rule that applies to the user's markets.
 
-## Social content (applies to `/marketing:brand`, `/marketing:social`, `/marketing:post`)
+## Social content (applies to `/marketing:brand`, `/marketing:social`, `/marketing:post`, `/marketing:branding`, `/marketing:brandcreate`)
 These topics are jurisdiction-dependent. Name them, check them, and tell the user to verify when stakes are high.
 1. **Publishing is the user's act.** The plugin produces scripts as files. Creating drafts in a scheduler or social tool requires the user's explicit request; even then, only drafts or items for review, never direct publishing. Never boost posts or spend ad budget, and never reply to comments or DMs, without an explicit request naming the exact action and amount.
 2. **Advertising disclosure.** Paid, gifted and affiliate content must be labelled, using the platform's branded-content label plus a clear caption tag. In Italy, AGCM and IAP guidance applies, along with AGCOM rules for larger influencers.
@@ -33,6 +33,7 @@ These topics are jurisdiction-dependent. Name them, check them, and tell the use
 6. **Music and assets.** Business accounts may have restricted music libraries. Use only licensed audio, fonts and images.
 7. **Regulated claims.** Health, beauty before/after, finance, food, alcohol, kids: avoid the claim or check it against the rules.
 8. **Originality.** No copying of other accounts' scripts, formats or visual identity.
+9. **Graphics.** Use only the user's own assets, licensed fonts and licensed or generated imagery. No third-party logos or trademarks, no celebrities. Never present AI-generated people as real customers or staff. Paid image generation is announced with its cost and needs the user's yes first.
 
 ## Execution safety (applies to `/marketing:apply` and `/marketing:auto`)
 1. **Plan first, act second.** No write to any provider or file before the user has approved the specific line of the plan.

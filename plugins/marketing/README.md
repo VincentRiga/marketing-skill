@@ -19,11 +19,14 @@ A Claude Code plugin that takes the way you sell today and turns it into a reven
 | `/marketing:brand` | Agency-style brand analysis: positioning, personas, voice, proof bank, offer map, content pillars, IG account diagnosis | No |
 | `/marketing:social` | Strategy for selling through posts: funnel mix, pillars, cadence, conversion paths, and a content plan | No |
 | `/marketing:post <idea or topic>` | Production-ready IG scripts (reel, carousel, single image, stories) with caption, hook variants, shot list, QA review | No (files only, never publishes) |
+| `/marketing:branding [url]` | Visual branding audit of the website: logo, colours, fonts, contrast, consistency, selling hierarchy; extracts design tokens | No |
+| `/marketing:brandcreate <what>` | Creates on-brand graphics on request (posts, carousels, stories, covers, ads, banners, OG images) as files with editable sources | Files only; asks before paid image generation |
 | `/marketing:help` | This list | No |
 
 Typical flows:
 - Sales and pricing: `/marketing:auto`, or `audit → competitors → costs → pricing → plan → apply → measure`.
 - Social: `brand → social → post`.
+- Visual: `branding → brandcreate` (e.g. turn a `/marketing:post` carousel script into finished slides).
 
 ## Principles
 

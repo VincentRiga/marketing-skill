@@ -2,7 +2,7 @@
 
 Turn the way you sell today into a revenue machine, from inside Claude Code.
 
-The `marketing` plugin audits your project, researches competitors, works out your costs, proposes competitive and optimal prices plus conversion changes grounded in behavioral economics (framing, anchoring, decoy, scarcity, and more), and, once you approve the plan, executes it through Stripe, Shopify or code edits. It also has an autonomous mode, where a team of subagents debates the plan before you see it, and a social module that analyzes your brand, builds a strategy for selling through Instagram and writes production-ready post scripts.
+The `marketing` plugin audits your project, researches competitors, works out your costs, proposes competitive and optimal prices plus conversion changes grounded in behavioral economics (framing, anchoring, decoy, scarcity, and more), and, once you approve the plan, executes it through Stripe, Shopify or code edits. It also has an autonomous mode, where a team of subagents debates the plan before you see it, and a social module that analyzes your brand, builds a strategy for selling through Instagram writes production-ready post scripts, audits the visual branding of your site and creates on-brand graphics on request.
 
 ## Install
 
