@@ -21,11 +21,14 @@ A Claude Code plugin that takes the way you sell today and turns it into a reven
 | `/marketing:post <idea or topic>` | Production-ready IG scripts (reel, carousel, single image, stories) with caption, hook variants, shot list, QA review | No (files only, never publishes) |
 | `/marketing:branding [url]` | Visual branding audit of the website: logo, colours, fonts, contrast, consistency, selling hierarchy; extracts design tokens | No |
 | `/marketing:brandcreate <what>` | Creates on-brand graphics on request (posts, carousels, stories, covers, ads, banners, OG images) as files with editable sources | Files only; asks before paid image generation |
+| `/marketing:uxaudit [url]` | Studio-grade UI/UX conversion audit: 10 lenses, mobile and desktop screenshots, located fixes, AI-slop check | No |
+| `/marketing:redesign <page>` | High-end, no-AI-slop redesign: art direction, then mockups for approval, then implementation on a branch with visual QA | Code on a branch, after approval; never deploys |
 | `/marketing:help` | This list | No |
 
 Typical flows:
 - Sales and pricing: `/marketing:auto`, or `audit → competitors → costs → pricing → plan → apply → measure`.
 - Social: `brand → social → post`.
+- Design and conversion: `branding → uxaudit → plan → redesign → measure`.
 - Visual: `branding → brandcreate` (e.g. turn a `/marketing:post` carousel script into finished slides).
 
 ## Principles
@@ -50,6 +53,8 @@ Add your own in `references/principles/` (see the README there).
 | copy-strategist | sonnet | Copy and offer proposals |
 | skeptic | sonnet | Challenges every proposal |
 | compliance | sonnet | Guardrails, veto power |
+| ux-researcher | sonnet | UI/UX conversion audit (when there is a site) |
+| design-director | opus | Art direction, design proposals, AI-slop veto |
 | head-of-marketing | opus | Final decision, writes the plan |
 
 Social team (used by `/marketing:brand` and `/marketing:post`):

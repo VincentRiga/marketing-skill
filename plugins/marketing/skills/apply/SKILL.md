@@ -21,6 +21,7 @@ Reply in the user's language. Read `${CLAUDE_PLUGIN_ROOT}/references/guardrails.
    4. Execute. Stripe prices are immutable: create the new price, then archive the old one. Never delete. Never migrate existing subscribers unless that is a separate approved line.
    5. Verify by reading back the object or file.
    6. Append to `.marketing/log.md`: date, action ID, provider, object type and ID, before → after, rollback steps.
+4b. **Design-family actions** follow `${CLAUDE_PLUGIN_ROOT}/references/design/redesign-playbook.md`: direction and mockup approved first, work on a branch, a visual QA loop with screenshots, and never deploy.
 5. **No connector for a step** → print exact manual instructions (dashboard clicks or CLI commands) and mark the step "manual, pending" in the log.
 6. **On error:** stop that action, roll back its partial changes if it is safe to do so, log what happened, and continue only with independent actions.
 7. **Finish** with a summary: done, pending manual, skipped, plus the date to run `/marketing:measure`, and update the plan file's status.

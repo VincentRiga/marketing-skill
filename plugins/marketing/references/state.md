@@ -20,5 +20,10 @@ All commands share state through a `.marketing/` folder at the root of the user'
 | `branding.md` | branding | Visual identity summary, design tokens (YAML), issues, missing assets |
 | `branding/screenshots/` | branding | Page screenshots used in the audit |
 | `creative/<date>-<slug>/` | brandcreate | Final graphics, editable sources, brief with alt text and cost |
+| `ux-audit.md` | uxaudit, auto | Score per page and lens, findings U1…, slop tells, quick wins, redesign candidates |
+| `ux/screenshots/` | uxaudit, auto | Page screenshots, mobile and desktop |
+| `design/direction.md` | redesign | Goal per page, art direction, wireframes, copy, assets |
+| `design/mockups/` | redesign | Rendered mockups for each direction |
+| `design/<page>/` | redesign | Before/after screenshots of the changes made |
 
 Before writing a file that exists, read it and update it; don't silently overwrite previous findings. Dates are absolute (YYYY-MM-DD).

@@ -20,11 +20,11 @@ Markets: <countries>. Stripe mode: <test/live/none>. Connectors: <list>.
 
 ### A1. <short title>  [ ] approved
 - **Touchpoint:** <page / email / checkout / Stripe object>
-- **Principle:** <card name> (family: <family>)
+- **Principle:** <card name> (family: <family>). For design actions: <UX lens> (family: design, findings: U1, U4)
 - **Before → After:**
   - ❌ <current>
   - ✅ <proposed>
-- **How:** <code edit in file:line | Stripe: create price X, archive Y | Shopify: ... | manual step>
+- **How:** <code edit in file:line | Stripe: create price X, archive Y | Shopify: ... | design: /marketing:redesign <page>, mockup path | manual step>
 - **Evidence it's honest:** <data that backs every claim, e.g. price history, real stock>
 - **Risk:** low/medium/high + why. Guardrail: <rule>
 - **Impact / effort:** H/M/L, H/M/L

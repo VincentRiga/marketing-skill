@@ -16,6 +16,6 @@ Reply in the user's language. Read `${CLAUDE_PLUGIN_ROOT}/references/branding/br
 4. **Measure.** Compute text/background contrast ratios for the main combinations (show the numbers). Check font licences when they're stated.
 5. **Selling lens.** For each key page: value proposition above the fold, one dominant CTA, credible trust signals, hierarchy leading to price and CTA.
 6. **Write `.marketing/branding.md`** with the summary, design tokens (YAML), issues table and gaps, as described in the reference.
-7. **Report**: the identity in 3 lines, the top 5 issues, missing assets, and the next steps (`/marketing:brandcreate` for missing assets, `/marketing:plan` for site fixes).
+7. **Report**: the identity in 3 lines, the top 5 issues, missing assets, and the next steps (`/marketing:brandcreate` for missing assets, `/marketing:uxaudit` for a full UI/UX conversion audit, `/marketing:redesign` to rebuild a page).
 
 This command never edits the site.

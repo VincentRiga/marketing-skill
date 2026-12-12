@@ -10,8 +10,11 @@ Reply in the user's language. Read `${CLAUDE_PLUGIN_ROOT}/references/plan-templa
 
 ## Steps
 
-1. Read `.marketing/audit.md` (run `/marketing:audit` first if missing), plus `pricing.md` and `competitors.md` if present.
-2. Draft actions from the findings. For each, open the relevant principle card and follow its Implement, Don't-use-when and Guardrail sections.
+1. Read `.marketing/audit.md` (run `/marketing:audit` first if missing), plus `pricing.md`, `competitors.md`, `ux-audit.md` and `branding.md` if present.
+2. Draft actions from the findings.
+   - UX findings (U-IDs) become actions in the **design** family. Group related findings per page, use the UX lens in place of a principle card, and follow `${CLAUDE_PLUGIN_ROOT}/references/design/anti-slop.md`.
+   - A page flagged for redesign becomes a single action, run through `/marketing:redesign`.
+   - For every other action, open the relevant principle card and follow its Implement, Don't-use-when and Guardrail sections.
 3. **Check every action:**
    - at most one principle per family on the same touchpoint;
    - every claim is backed by evidence you can cite (price history, real stock, real sales);

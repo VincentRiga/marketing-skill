@@ -35,6 +35,15 @@ These topics are jurisdiction-dependent. Name them, check them, and tell the use
 8. **Originality.** No copying of other accounts' scripts, formats or visual identity.
 9. **Graphics.** Use only the user's own assets, licensed fonts and licensed or generated imagery. No third-party logos or trademarks, no celebrities. Never present AI-generated people as real customers or staff. Paid image generation is announced with its cost and needs the user's yes first.
 
+## Design and UX (applies to `/marketing:uxaudit`, `/marketing:redesign` and design-family plan lines)
+1. **No dark patterns.**
+   - Banned: confirmshaming, pre-ticked consent or add-ons, hidden costs revealed late, hard-to-cancel flows, disguised ads, nagging, fake "X people are viewing" widgets.
+   - EU: UCPD applies everywhere; DSA Art. 25 also covers online platforms.
+2. **Accessibility.** Never ship below WCAG AA. The European Accessibility Act covers many e-commerce sites and services.
+3. **Proof is real.** Every review, logo, number and badge shown must exist and be verifiable. AI-generated people are never presented as customers.
+4. **No regressions.** Performance (LCP, CLS, INP) and existing functionality must not get worse. Check before vs after.
+5. **Branch, never deploy.** Code changes go on a branch. Commit only when asked. Never push, deploy or publish without an explicit request.
+
 ## Execution safety (applies to `/marketing:apply` and `/marketing:auto`)
 1. **Plan first, act second.** No write to any provider or file before the user has approved the specific line of the plan.
 2. **Test mode first.** For Stripe, check whether the connected key or account is in live or test mode and say so explicitly before any write. Prefer doing everything in test mode first.
