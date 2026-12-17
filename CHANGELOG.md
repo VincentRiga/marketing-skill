@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.0 (2026-12-17): renamed to Brand Desk
+
+### Breaking
+- The plugin `marketing` is now `branddesk`. Commands change from `/marketing:...` to `/branddesk:...`, and agents from `marketing:...` to `branddesk:...`. There are no aliases.
+- Install `branddesk@marketing-skill` and uninstall `marketing@marketing-skill`.
+
+### Unchanged
+- Project data stays in `.marketing/`. The repository and marketplace names are the same.
+- Saved benchmark results keep the old names, as a record of those runs.
+
 ## 0.6.0 (2026-12-17): international brand intelligence
 
 ### Added

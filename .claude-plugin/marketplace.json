@@ -8,9 +8,9 @@
   },
   "plugins": [
     {
-      "name": "marketing",
+      "name": "branddesk",
       "description": "Behavioral-pricing, conversion and social selling pack: pricing, approval-gated plans, brand analysis and agency-grade Instagram scripts, with guardrails.",
-      "source": "./plugins/marketing",
+      "source": "./plugins/branddesk",
       "category": "productivity"
     }
   ]
