@@ -6,6 +6,8 @@ argument-hint: "[competitor names or URLs, optional]"
 
 # /marketing:competitors
 
+While you research, note any company with a name or logo close to the user's, with its URL. Report it, and recommend `/marketing:clearance`.
+
 Reply in the user's language. Read `${CLAUDE_PLUGIN_ROOT}/references/pricing-math.md` (section 3) and `${CLAUDE_PLUGIN_ROOT}/references/connectors.md`.
 
 ## Steps

@@ -39,6 +39,8 @@ If the client has no subagent tool, play the roles yourself in sequence, keeping
 
 **Phase 1: Scan (parallel).** If the project has a website or app UI, first capture screenshots of the key pages yourself into `.marketing/ux/screenshots/`, at 390 px (mobile) and 1440 px (desktop), as described in `${CLAUDE_PLUGIN_ROOT}/references/design/ux-audit.md`. Then launch `scout`, `market-researcher` and `finance-analyst` together, plus `ux-researcher` when screenshots or UI code exist. Its findings go to `.marketing/ux-audit.md`. Give each one the project path, `.marketing/profile.md` and `costs.json`, and the focus. Save their outputs to `.marketing/audit.md`, `competitors.md` and `pricing.md` (the floor section).
 
+If the scan or the market research turns up a name or logo close to the user's, don't debate it here: flag it in the plan under "Open questions" and recommend `/marketing:clearance` before any spending on the brand.
+
 **Phase 2: Proposals (parallel).** Launch `pricing-strategist`, `copy-strategist` and, if `ux-audit.md` exists, `design-director` with all Phase 1 outputs. The design-director turns the UX findings into design-family proposals, following `${CLAUDE_PLUGIN_ROOT}/references/design/`. Give all three the path to `${CLAUDE_PLUGIN_ROOT}/references/principles/`. Each returns numbered proposals in the plan-template action format. Save them to `.marketing/debate/proposals.md`.
 
 **Phase 3: Debate (max 2 rounds).**

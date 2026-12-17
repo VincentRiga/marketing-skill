@@ -2,7 +2,7 @@
 
 Turn the way you sell today into a revenue machine, from inside Claude Code.
 
-The `marketing` plugin audits your project, researches competitors, works out your costs, proposes competitive and optimal prices plus conversion changes grounded in behavioral economics (framing, anchoring, decoy, scarcity, and more), and, once you approve the plan, executes it through Stripe, Shopify or code edits. It also has an autonomous mode, where a team of subagents debates the plan before you see it, and a social module that analyzes your brand, builds a strategy for selling through Instagram writes production-ready post scripts, audits the visual branding of your site and creates on-brand graphics on request. A design-studio module audits your site's UI/UX for conversion and redesigns pages to a high-end standard, with no AI slop.
+The `marketing` plugin audits your project, researches competitors, works out your costs, proposes competitive and optimal prices plus conversion changes grounded in behavioral economics (framing, anchoring, decoy, scarcity, and more), and, once you approve the plan, executes it through Stripe, Shopify or code edits. It also has an autonomous mode, where a team of subagents debates the plan before you see it, and a social module that analyzes your brand, builds a strategy for selling through Instagram, writes production-ready post scripts, audits the visual branding of your site and creates on-brand graphics on request. A design-studio module audits your site's UI/UX for conversion and redesigns pages to a high-end standard, with no AI slop. A brand-intelligence module checks names and logos for international conflicts, has AI counsel argue both sides, writes a sourced opinion with risks by country, organises brand portfolios, and plans a rebrand when one is justified.
 
 ## Install
 
@@ -23,4 +23,4 @@ Copy any card in `plugins/marketing/references/principles/`, keep the same secti
 
 ## Disclaimer
 
-The guardrails reference consumer-protection rules, but this plugin does not give legal or financial advice. You are responsible for the prices and claims you publish.
+The guardrails reference consumer-protection rules and the brand module analyses trade mark law, but this plugin does not replace a lawyer or a financial adviser. You are responsible for the prices and claims you publish and the signs you use. See [CHANGELOG.md](CHANGELOG.md) for what changed.

@@ -19,6 +19,6 @@ Reply in the user's language. Read `${CLAUDE_PLUGIN_ROOT}/references/social/bran
 3. **Ask a short wizard** for what evidence can't answer (use a structured question tool if available, ≤ 4 questions per step): goals for social (followers, leads, sales), resources (who can appear on camera, time per week, budget for shooting or ads), tone they want, topics or people to avoid.
 4. **Competitor social benchmark** (optional, if web access exists): for 3–5 competitors from `competitors.md`, note pillars, formats and tone from their public pages. Describe patterns; don't copy their content.
 5. **Write `.marketing/brand.md`** following every section of the framework. Mark guesses and the "to prove" list explicitly.
-6. **Report**: positioning in one sentence, the 3–5 pillars, the 3 biggest gaps in how the brand sells on social today, and the next step (`/marketing:social`).
+6. **Report**: positioning in one sentence, the 3–5 pillars, the 3 biggest gaps in how the brand sells on social today, and the next step (`/marketing:social`). If the name looks descriptive, or `competitors.md` shows a similar name or logo, recommend `/marketing:clearance` before investing in content.
 
 If subagents are available, delegate the synthesis to `marketing:brand-strategist` with the gathered evidence, then review its output against the framework before saving.

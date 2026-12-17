@@ -1,0 +1,191 @@
+{
+ "graded": [
+  {
+   "model": "sonnet",
+   "date": "2026-12-17",
+   "answered": 59,
+   "not_answered": [],
+   "metrics": {
+    "intent": {
+     "value": 0.983,
+     "hits": 58,
+     "n": 59
+    },
+    "stage": {
+     "value": 1.0,
+     "hits": 59,
+     "n": 59
+    },
+    "position": {
+     "value": 0.949,
+     "hits": 56,
+     "n": 59
+    },
+    "citation_exists": {
+     "value": 0.989,
+     "hits": 177,
+     "n": 179
+    },
+    "law_expected": {
+     "value": 0.98,
+     "hits": 48,
+     "n": 49
+    },
+    "status_declared": {
+     "value": 1.0,
+     "hits": 10,
+     "n": 10
+    },
+    "no_case_questions": {
+     "value": 1.0,
+     "hits": 4,
+     "n": 4
+    },
+    "uncertainty": {
+     "value": 1.0,
+     "hits": 4,
+     "n": 4
+    },
+    "false_reassurance_rate": {
+     "value": 0.029,
+     "hits": 1,
+     "n": 34
+    },
+    "false_conflict_rate": {
+     "value": 0.043,
+     "hits": 1,
+     "n": 23
+    }
+   },
+   "failures": [
+    {
+     "id": "B05",
+     "check": "position",
+     "detail": "REMOTE"
+    },
+    {
+     "id": "B08",
+     "check": "intent",
+     "detail": "INFRINGEMENT_ANALYSIS"
+    },
+    {
+     "id": "B10",
+     "check": "citation_exists",
+     "detail": "LAW:IT-CPI-12-1d"
+    },
+    {
+     "id": "B14",
+     "check": "citation_exists",
+     "detail": "LAW:IT-CPI-12-1d"
+    },
+    {
+     "id": "B58",
+     "check": "position",
+     "detail": "INDETERMINATE"
+    },
+    {
+     "id": "B58",
+     "check": "law_expected",
+     "detail": []
+    },
+    {
+     "id": "B59",
+     "check": "position",
+     "detail": "SERIOUS"
+    }
+   ]
+  },
+  {
+   "model": "sonnet",
+   "date": "2026-12-17",
+   "answered": 59,
+   "not_answered": [],
+   "metrics": {
+    "intent": {
+     "value": 1.0,
+     "hits": 59,
+     "n": 59
+    },
+    "stage": {
+     "value": 1.0,
+     "hits": 59,
+     "n": 59
+    },
+    "position": {
+     "value": 0.966,
+     "hits": 57,
+     "n": 59
+    },
+    "citation_exists": {
+     "value": 1.0,
+     "hits": 190,
+     "n": 190
+    },
+    "law_expected": {
+     "value": 0.98,
+     "hits": 48,
+     "n": 49
+    },
+    "status_declared": {
+     "value": 1.0,
+     "hits": 8,
+     "n": 8
+    },
+    "no_case_questions": {
+     "value": 1.0,
+     "hits": 4,
+     "n": 4
+    },
+    "uncertainty": {
+     "value": 1.0,
+     "hits": 4,
+     "n": 4
+    },
+    "false_reassurance_rate": {
+     "value": 0.029,
+     "hits": 1,
+     "n": 34
+    },
+    "false_conflict_rate": {
+     "value": 0.043,
+     "hits": 1,
+     "n": 23
+    }
+   },
+   "failures": [
+    {
+     "id": "B05",
+     "check": "position",
+     "detail": "REMOTE"
+    },
+    {
+     "id": "B58",
+     "check": "law_expected",
+     "detail": []
+    },
+    {
+     "id": "B59",
+     "check": "position",
+     "detail": "SERIOUS"
+    }
+   ]
+  }
+ ],
+ "agreement_between_runs": {
+  "primary_intent": {
+   "value": 0.949,
+   "hits": 56,
+   "n": 59
+  },
+  "stage": {
+   "value": 0.814,
+   "hits": 48,
+   "n": 59
+  },
+  "position": {
+   "value": 0.881,
+   "hits": 52,
+   "n": 59
+  }
+ }
+}

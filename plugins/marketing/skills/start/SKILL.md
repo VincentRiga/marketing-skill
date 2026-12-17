@@ -10,6 +10,7 @@ Reply in the user's language. This is the interactive pipeline: you run each ste
 
 1. **Audit.** Follow `${CLAUDE_PLUGIN_ROOT}/skills/audit/SKILL.md`. Pause: show the top findings, ask whether to continue to pricing or go straight to the plan.
 1b. **UX audit.** If the project has a website or app UI, offer to run `${CLAUDE_PLUGIN_ROOT}/skills/uxaudit/SKILL.md`. Run `branding` first if there are no design tokens. Pause and show the score and the biggest leak.
+1c. **Brand conflicts.** If the brand is new, about to expand abroad, or has never been checked, offer `/marketing:clearance`. A running legal deadline comes before every other step.
 2. **Competitors.** Skip if the user doesn't want pricing changes. Follow `${CLAUDE_PLUGIN_ROOT}/skills/competitors/SKILL.md`.
 3. **Costs wizard.** Follow `${CLAUDE_PLUGIN_ROOT}/skills/costs/SKILL.md`.
 4. **Pricing.** Follow `${CLAUDE_PLUGIN_ROOT}/skills/pricing/SKILL.md`.

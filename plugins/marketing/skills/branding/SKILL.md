@@ -18,4 +18,6 @@ Reply in the user's language. Read `${CLAUDE_PLUGIN_ROOT}/references/branding/br
 6. **Write `.marketing/branding.md`** with the summary, design tokens (YAML), issues table and gaps, as described in the reference.
 7. **Report**: the identity in 3 lines, the top 5 issues, missing assets, and the next steps (`/marketing:brandcreate` for missing assets, `/marketing:uxaudit` for a full UI/UX conversion audit, `/marketing:redesign` to rebuild a page).
 
+If the logo or the name resembles another brand found along the way, flag it and recommend `/marketing:clearance`.
+
 This command never edits the site.

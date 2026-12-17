@@ -1,0 +1,1140 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "risk-assessment",
+ "type": "object",
+ "required": [
+  "date",
+  "scores_are_probabilities",
+  "blocking_conflicts",
+  "risks"
+ ],
+ "properties": {
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "scope": {
+   "type": "string"
+  },
+  "scores_are_probabilities": {
+   "type": "boolean",
+   "enum": [
+    false
+   ]
+  },
+  "blocking_conflicts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "dimension",
+     "why"
+    ],
+    "properties": {
+     "dimension": {
+      "type": "string",
+      "enum": [
+       "ABSOLUTE_REFUSAL_RISK",
+       "RELATIVE_REFUSAL_RISK",
+       "OPPOSITION_RISK",
+       "INFRINGEMENT_RISK",
+       "ENFORCEABILITY_WEAKNESS",
+       "UNFAIR_COMPETITION_RISK",
+       "COPYRIGHT_RISK",
+       "DESIGN_RIGHT_RISK",
+       "DOMAIN_DISPUTE_RISK",
+       "LITIGATION_EXPOSURE",
+       "INTERNATIONAL_EXPANSION_RISK",
+       "COMMERCIAL_CONFUSION_RISK",
+       "REBRANDING_URGENCY"
+      ]
+     },
+     "why": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "risks": {
+   "type": "object",
+   "required": [],
+   "properties": {
+    "ABSOLUTE_REFUSAL_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "RELATIVE_REFUSAL_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "OPPOSITION_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "INFRINGEMENT_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "ENFORCEABILITY_WEAKNESS": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "UNFAIR_COMPETITION_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "COPYRIGHT_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "DESIGN_RIGHT_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "DOMAIN_DISPUTE_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "LITIGATION_EXPOSURE": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "INTERNATIONAL_EXPANSION_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "COMMERCIAL_CONFUSION_RISK": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "REBRANDING_URGENCY": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "EVIDENCE_CONFIDENCE": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "SOURCE_QUALITY": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "SEARCH_COVERAGE": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "LEGAL_UNCERTAINTY": {
+     "type": "object",
+     "required": [
+      "value",
+      "rationale",
+      "evidence_ids",
+      "assumptions",
+      "contrary_elements",
+      "missing_information",
+      "overrides"
+     ],
+     "properties": {
+      "value": {
+       "type": [
+        "number",
+        "string"
+       ],
+       "minimum": 0,
+       "maximum": 100,
+       "pattern": "^INDETERMINATE$"
+      },
+      "rationale": {
+       "type": "string",
+       "minLength": 1
+      },
+      "evidence_ids": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "assumptions": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "contrary_elements": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "missing_information": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "overrides": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "additionalProperties": false
+}

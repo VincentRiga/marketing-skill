@@ -1,0 +1,121 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "argument",
+ "type": "object",
+ "required": [
+  "round",
+  "role",
+  "points"
+ ],
+ "properties": {
+  "round": {
+   "type": "string",
+   "enum": [
+    "1_CLAIM",
+    "2_DEFENCE",
+    "3_REPLY",
+    "4_REJOINDER"
+   ]
+  },
+  "role": {
+   "type": "string",
+   "enum": [
+    "OPPOSING_COUNSEL",
+    "DEFENSE_COUNSEL"
+   ]
+  },
+  "points": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "answers",
+     "ground",
+     "jurisdiction",
+     "argument",
+     "law_ids",
+     "evidence_ids",
+     "burden_on",
+     "strength",
+     "weakest_point"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[CD]-\\d+$"
+     },
+     "answers": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "ground": {
+      "type": "string",
+      "minLength": 1
+     },
+     "jurisdiction": {
+      "type": "string",
+      "minLength": 1
+     },
+     "argument": {
+      "type": "string",
+      "minLength": 1
+     },
+     "law_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "case_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "burden_on": {
+      "type": "string",
+      "minLength": 1
+     },
+     "assumptions": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "strength": {
+      "type": "string",
+      "enum": [
+       "STRONG",
+       "ARGUABLE",
+       "WEAK"
+      ]
+     },
+     "weakest_point": {
+      "type": "string",
+      "minLength": 1
+     },
+     "conceded": {
+      "type": "boolean"
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ },
+ "additionalProperties": false
+}

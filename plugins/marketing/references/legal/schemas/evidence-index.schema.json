@@ -1,0 +1,100 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "evidence-index",
+ "type": "object",
+ "required": [
+  "evidence"
+ ],
+ "properties": {
+  "evidence": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "statement",
+     "statement_type",
+     "source",
+     "url",
+     "document",
+     "acquired_at",
+     "territory",
+     "relevant_content",
+     "reliability",
+     "limits",
+     "supports"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^E-\\d+$"
+     },
+     "statement": {
+      "type": "string",
+      "minLength": 1
+     },
+     "statement_type": {
+      "type": "string",
+      "enum": [
+       "ESTABLISHED_FACT",
+       "USER_STATEMENT",
+       "INFERENCE",
+       "HYPOTHESIS",
+       "MISSING_INFORMATION",
+       "DISPUTED"
+      ]
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     },
+     "url": {
+      "type": "string"
+     },
+     "document": {
+      "type": "string"
+     },
+     "acquired_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}.*)?$"
+     },
+     "territory": {
+      "type": "string",
+      "minLength": 1
+     },
+     "search_id": {
+      "type": "string"
+     },
+     "relevant_content": {
+      "type": "string",
+      "minLength": 1
+     },
+     "reliability": {
+      "type": "string",
+      "enum": [
+       "HIGH",
+       "MEDIUM",
+       "LOW"
+      ]
+     },
+     "reliability_reason": {
+      "type": "string",
+      "minLength": 1
+     },
+     "limits": {
+      "type": "string"
+     },
+     "supports": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

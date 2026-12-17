@@ -23,12 +23,17 @@ A Claude Code plugin that takes the way you sell today and turns it into a reven
 | `/marketing:brandcreate <what>` | Creates on-brand graphics on request (posts, carousels, stories, covers, ads, banners, OG images) as files with editable sources | Files only; asks before paid image generation |
 | `/marketing:uxaudit [url]` | Studio-grade UI/UX conversion audit: 10 lenses, mobile and desktop screenshots, located fixes, AI-slop check | No |
 | `/marketing:redesign <page>` | High-end, no-AI-slop redesign: art direction, then mockups for approval, then implementation on a branch with visual QA | Code on a branch, after approval; never deploys |
+| `/marketing:clearance <name> [logo]` | Brand intelligence and conflict check for names, logos, domains and company names: protectability, seven search levels, opposing and defence counsel, evidence audit, risk scores by country, reasoned opinion. Also answers trade mark questions without a case | Files only |
+| `/marketing:rebrand [name\|logo\|full]` | Keep or change? Then brand DNA, 40–60 names, funnel, separate name and logo clearance, migration plan with rollback | Files only; you choose at each step |
+| `/marketing:portfolio [brands]` | Who owns what, brand architecture, registration priorities and intra-group agreements for several brands | Files only |
+| `/marketing:watch <brand>` | Dated snapshot compared with the last one: new filings, names, domains, apps, deadlines. Runs on request, it isn't active monitoring | Files only |
 | `/marketing:help` | This list | No |
 
 Typical flows:
 - Sales and pricing: `/marketing:auto`, or `audit → competitors → costs → pricing → plan → apply → measure`.
 - Social: `brand → social → post`.
 - Design and conversion: `branding → uxaudit → plan → redesign → measure`.
+- Brand protection: `clearance → rebrand` (only if justified) `→ branding → apply`, then `watch`. Several brands: `portfolio`.
 - Visual: `branding → brandcreate` (e.g. turn a `/marketing:post` carousel script into finished slides).
 
 ## Principles
@@ -66,7 +71,37 @@ Social team (used by `/marketing:brand` and `/marketing:post`):
 | creative-director | opus | Craft and strategy review, demands revisions |
 | compliance | sonnet | Disclosure, testimonials, claims, originality |
 
+Brand protection team (used by `/marketing:clearance`, `/marketing:rebrand`, `/marketing:portfolio` and `/marketing:watch`). The main thread is lead counsel and Chief Strategy Officer, because subagents can't start other subagents:
+
+| Agent | Default model | Role |
+|---|---|---|
+| trademark-researcher | sonnet | Trade mark investigator: registers and real-world use, with sources and gaps |
+| law-researcher | sonnet | Opens official law and case law, checks version and dates |
+| linguistic-analyst | sonnet | Meaning, sound and associations in each language |
+| visual-analyst | sonnet | Logo comparison and originality |
+| opposing-counsel | sonnet | Argues the case against you |
+| defense-counsel | sonnet | Answers it point by point |
+| independent-reviewer | opus | Judges both sides and the scores |
+| evidence-auditor | sonnet | Checks that each source supports its sentence |
+| red-team-reviewer | opus | Attacks the final opinion |
+| ip-counsel | opus | Rules on each conflict, writes the opinion |
+| naming-strategist | sonnet | Generates and filters new names |
+| portfolio-architect | opus | Ownership map and brand architecture |
+| brand-strategist | sonnet | Brand DNA |
+
 Models are sized to the task, not all set to the biggest one. Change `model:` in `agents/*.md` to tune cost and quality.
+
+## Brand intelligence: modes, checks and limits
+
+`/marketing:clearance` accepts `--quick`, `--standard` (default) and `--deep`, plus `--adversarial`, `--international` and `--pre-filing`. Other flags: `--jurisdictions`, `--goods-services`, `--classes`, `--logo`, `--company`, `--first-use`, `--target-market`, `--expansion-market`, `--deadline`, `--case-file`, `--budget`. The 0.5.0 form, `<name> [logo] [countries] [sector]`, still works.
+
+`scripts/brandintel.py` does what shouldn't depend on a model: spelling and sound metrics, query variants, logo hashes, case file validation, citation checks, snapshot comparison, privacy check. It was tested on Python 3.14; it uses only the standard library and should run on 3.9 or later, which is untested. Pillow is optional, for logos. Without Python the commands still work and say which checks didn't run.
+
+- **Legal knowledge base:** `references/legal/kb/`. Coverage is uneven and declared: the EU and Italy have the main provisions read; the US, UK, DE, FR, ES, CH, BR and AU are partial; CN, CA, JP, KR, IN and AE are pointers to official sources only. See `references/legal/law-map.md`.
+- **Scores are ordered judgments, not probabilities.** Without evidence they are INDETERMINATE.
+- **Registers may block automated access.** The plugin logs a gap and gives you the query; it never bypasses a CAPTCHA.
+- **Not included:** OCR, image embeddings, automatic Vienna codes, phonetics beyond it, en, es, fr and de, and background monitoring.
+- **Tests:** `benchmarks/`, with what was run and what wasn't.
 
 ## Safety by design
 
@@ -74,6 +109,7 @@ Models are sized to the task, not all set to the biggest one. Change `model:` in
 - Stripe: test mode first. Every live-money action is confirmed individually, prices are never deleted (new price + archive old one), existing subscribers are grandfathered by default.
 - No fake scarcity, fake reference prices, fake reviews or hidden renewals. See `references/guardrails.md` (EU Omnibus / UCPD and others). This is not legal advice.
 - Social: scripts are files. Nothing is published, scheduled, boosted or replied to without your explicit request. Claims only from the brand's proof bank; disclosure, consent and originality are checked.
+- Brand clearance is an AI analysis, not a lawyer's opinion. It never files, pays, registers domains or contacts anyone, and it never declares a name "free".
 - Every write is logged to `.marketing/log.md` with rollback steps.
 
 ## Connectors
@@ -82,4 +118,4 @@ Works with whatever is connected and degrades gracefully: Stripe (MCP or CLI), S
 
 ## Data
 
-Everything the plugin learns lives in `.marketing/` in your project (profile, costs, competitors, plan, log, results). Costs are never sent to external services.
+Everything the plugin learns lives in `.marketing/` in your project (profile, costs, competitors, plan, log, results). Costs are never sent to external services. Legal cases live in `.marketing/legal/cases/`: keep them out of git. A `.gitignore` entry doesn't protect files already tracked, backups or synced folders, so run `brandintel.py privacy <folder>`.

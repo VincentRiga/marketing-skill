@@ -12,6 +12,8 @@ Tool names differ between installations (MCP servers are often prefixed with a r
 | Ads | `meta ads`, `google ads`, `tiktok ads` | ad performance, ads library research | none by default; boosting or spending only on an explicit request with the amount stated | Print steps |
 | Image / video generation | image or video generation tools | storyboard frames, cover mockups (only if the user asks) | generated assets, labelled as AI-generated where required | Describe visuals in the shot list |
 | Web research | a web search tool and a web fetch tool (or a fetch subagent) | competitor pages, pricing, reviews | none | Ask the user for competitor names and URLs, and pasted pricing |
+| Trade mark registers | any connected register tool or official API; otherwise web fetch or a browser on TMview, EUIPO, WIPO Global Brand Database and national offices | marks, owners, status, images | none, ever (no filings) | Give the user the link and the exact query, and log a gap |
+| Local checks | `python` or `python3` (3.9+), optionally Pillow | similarity, logo hashes, case validation, citation and privacy checks | case files only | Do the steps by hand and list the checks not run |
 | Questions | a structured question tool (e.g. AskUserQuestion) | wizard steps | none | Ask in plain prose, one question at a time |
 | Subagents | an Agent/Task tool | parallel research and debate in `/marketing:auto` | none | Run the roles sequentially yourself |
 

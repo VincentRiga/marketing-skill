@@ -1,0 +1,156 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "case",
+ "type": "object",
+ "required": [
+  "id",
+  "case_id",
+  "case_number",
+  "name",
+  "court",
+  "jurisdiction",
+  "decision_date",
+  "official_source",
+  "read_channel",
+  "last_verified_at",
+  "procedural_context",
+  "material_facts",
+  "legal_questions",
+  "legal_principles",
+  "decision",
+  "reasoning_summary",
+  "authority_level",
+  "applicability_conditions",
+  "distinguishing_factors",
+  "subsequent_case_law",
+  "verification_status",
+  "read_scope"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^CASE:"
+  },
+  "case_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "case_number": {
+   "type": "string",
+   "minLength": 1
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "court": {
+   "type": "string",
+   "minLength": 1
+  },
+  "jurisdiction": {
+   "type": "string",
+   "minLength": 1
+  },
+  "decision_date": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "official_source": {
+   "type": "string"
+  },
+  "read_channel": {
+   "type": "string",
+   "enum": [
+    "OFFICIAL",
+    "REPRODUCTION",
+    "SECONDARY",
+    "NONE"
+   ]
+  },
+  "last_verified_at": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "procedural_context": {
+   "type": "string",
+   "minLength": 1
+  },
+  "material_facts": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "legal_questions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "legal_principles": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "minItems": 1
+  },
+  "decision": {
+   "type": "string",
+   "minLength": 1
+  },
+  "reasoning_summary": {
+   "type": "string"
+  },
+  "authority_level": {
+   "type": "string",
+   "minLength": 1
+  },
+  "applicability_conditions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "distinguishing_factors": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "subsequent_case_law": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "verification_status": {
+   "type": "string",
+   "enum": [
+    "VERIFIED_CURRENT",
+    "VERIFIED_HISTORICAL",
+    "SECONDARY_SOURCE_ONLY",
+    "REQUIRES_VERIFICATION",
+    "SUPERSEDED",
+    "NOT_YET_EFFECTIVE",
+    "UNVERIFIED"
+   ]
+  },
+  "read_scope": {
+   "type": "string",
+   "minLength": 1
+  }
+ },
+ "additionalProperties": false
+}

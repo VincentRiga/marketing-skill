@@ -1,0 +1,1124 @@
+{
+ "schema": "case.schema.json",
+ "cases": [
+  {
+   "id": "CASE:EU-SABEL",
+   "case_id": "61995CJ0251",
+   "case_number": "C-251/95",
+   "name": "SABEL v Puma",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "1997-11-11",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:61995CJ0251",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Is mere association enough for confusion?"
+   ],
+   "legal_principles": [
+    "Mere association because two signs share a similar meaning is not, by itself, likelihood of confusion."
+   ],
+   "decision": "Association alone is insufficient.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Conceptual similarity without confusion about origin"
+   ],
+   "distinguishing_factors": [
+    "Earlier mark with a reputation: a different test applies"
+   ],
+   "subsequent_case_law": [
+    "CASE:EU-CANON",
+    "CASE:EU-LLOYD"
+   ],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-CANON",
+   "case_id": "61997CJ0039",
+   "case_number": "C-39/97",
+   "name": "Canon v MGM",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "1998-09-29",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:61997CJ0039",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Does the earlier mark's distinctiveness affect the similarity needed between goods?"
+   ],
+   "legal_principles": [
+    "The distinctive character of the earlier mark, in particular its reputation, counts when deciding if goods are similar enough to confuse.",
+    "No confusion if the public couldn't believe that the goods come from the same or linked undertakings."
+   ],
+   "decision": "Interdependence of factors confirmed.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Similar but not identical goods"
+   ],
+   "distinguishing_factors": [
+    "Weak earlier mark"
+   ],
+   "subsequent_case_law": [
+    "CASE:EU-LLOYD"
+   ],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-LLOYD",
+   "case_id": "61997CJ0342",
+   "case_number": "C-342/97",
+   "name": "Lloyd Schuhfabrik v Klijsen",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "1999-06-22",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:61997CJ0342",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Can sound alone confuse?",
+    "How is distinctiveness measured?"
+   ],
+   "legal_principles": [
+    "Aural similarity alone may be enough for confusion.",
+    "The closer the goods and the more distinctive the earlier mark, the greater the risk.",
+    "Distinctiveness is assessed globally, including any descriptive element; no fixed percentage of recognition applies."
+   ],
+   "decision": "Global assessment.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Goods bought or recommended by word of mouth"
+   ],
+   "distinguishing_factors": [
+    "Signs chosen visually, or with a clear different meaning"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-LTJ",
+   "case_id": "62000CJ0291",
+   "case_number": "C-291/00",
+   "name": "LTJ Diffusion v Sadas Vertbaudet",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2003-03-20",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62000CJ0291",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "When are signs identical?"
+   ],
+   "legal_principles": [
+    "Identity means reproducing all elements without change or addition, or differences so small that an average consumer may miss them."
+   ],
+   "decision": "Strict notion of identity.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Double-identity claims"
+   ],
+   "distinguishing_factors": [
+    "Any visible added element"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Paragraph 54 and header"
+  },
+  {
+   "id": "CASE:EU-MEDION",
+   "case_id": "62004CJ0120",
+   "case_number": "C-120/04",
+   "name": "Medion v Thomson",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2005-10-06",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62004CJ0120",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Does adding a company name avoid confusion?"
+   ],
+   "legal_principles": [
+    "With identical goods, confusion is possible when a composite sign joins another's company name to an earlier mark of normal distinctiveness that keeps an independent distinctive role."
+   ],
+   "decision": "Adding a house mark may not help.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Identical goods",
+    "Earlier mark of normal distinctiveness",
+    "Earlier mark still independent inside the composite"
+   ],
+   "distinguishing_factors": [
+    "Weak or descriptive earlier element",
+    "The elements merge into a new meaning"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-ARSENAL",
+   "case_id": "62001CJ0206",
+   "case_number": "C-206/01",
+   "name": "Arsenal FC v Reed",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2002-11-12",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62001CJ0206",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Is use as a badge of loyalty outside trade mark use?"
+   ],
+   "legal_principles": [
+    "Where sign and goods are identical, the owner can stop the use; it doesn't matter that the sign is seen as a badge of support."
+   ],
+   "decision": "Infringement available.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Double identity"
+   ],
+   "distinguishing_factors": [
+    "Purely descriptive use"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-INTEL",
+   "case_id": "62007CJ0252",
+   "case_number": "C-252/07",
+   "name": "Intel v CPM",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2008-11-27",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62007CJ0252",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "What must the owner of a reputed mark prove?"
+   ],
+   "legal_principles": [
+    "A link between the marks is assessed globally; calling the earlier mark to mind amounts to a link.",
+    "A link alone doesn't prove unfair advantage or detriment.",
+    "Detriment to distinctiveness requires evidence of a change in consumers' economic behaviour, or a serious likelihood of it."
+   ],
+   "decision": "High evidential bar for blurring.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Earlier mark with a reputation"
+   ],
+   "distinguishing_factors": [
+    "No proven reputation in the territory"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-LOREAL",
+   "case_id": "62007CJ0487",
+   "case_number": "C-487/07",
+   "name": "L'Oréal v Bellure",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2009-06-18",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62007CJ0487",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Does unfair advantage need confusion or harm?"
+   ],
+   "legal_principles": [
+    "Unfair advantage needs neither confusion nor detriment: riding on the coat-tails of a reputed mark without paying is enough."
+   ],
+   "decision": "Free-riding is actionable.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Reputed mark",
+    "Intent to benefit from its attraction"
+   ],
+   "distinguishing_factors": [
+    "Descriptive overlap without reference to the reputed mark"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part, point 1 and most of point 2"
+  },
+  {
+   "id": "CASE:EU-GOOGLE",
+   "case_id": "62008CJ0236",
+   "case_number": "C-236/08 to C-238/08",
+   "name": "Google France v Louis Vuitton",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2010-03-23",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62008CJ0236",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Can a mark owner stop keyword ads?"
+   ],
+   "legal_principles": [
+    "The owner can stop a keyword ad for identical goods if an average user can't tell, or only with difficulty, whether the goods come from the owner.",
+    "The referencing service itself doesn't use the sign; its hosting exemption depends on a neutral role."
+   ],
+   "decision": "Depends on the clarity of the ad.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Keyword advertising"
+   ],
+   "distinguishing_factors": [
+    "An ad that clearly names an unrelated advertiser"
+   ],
+   "subsequent_case_law": [
+    "CASE:EU-INTERFLORA"
+   ],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-INTERFLORA",
+   "case_id": "62009CJ0323",
+   "case_number": "C-323/09",
+   "name": "Interflora v Marks & Spencer",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2011-09-22",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62009CJ0323",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Which functions of the mark are protected in keyword ads?"
+   ],
+   "legal_principles": [
+    "Keyword use can be stopped if it harms the origin function or substantially interferes with the investment function; in that context it doesn't harm the advertising function.",
+    "A reputed mark is also protected against free-riding and detriment."
+   ],
+   "decision": "Function-based test.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Keyword advertising by a competitor"
+   ],
+   "distinguishing_factors": [
+    "Fair presentation of an alternative: read the rest of the ruling"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part, point 1 and the start of point 2"
+  },
+  {
+   "id": "CASE:EU-IPTRANSLATOR",
+   "case_id": "62010CJ0307",
+   "case_number": "C-307/10",
+   "name": "IP Translator",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2012-06-19",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62010CJ0307",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "How precise must the list of goods be?"
+   ],
+   "legal_principles": [
+    "Goods and services must be identified clearly and precisely enough for authorities and competitors to know the scope of protection.",
+    "Class headings are allowed only if clear, and the applicant must say whether the whole alphabetical list is meant."
+   ],
+   "decision": "Clarity requirement.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Drafting or attacking a specification"
+   ],
+   "distinguishing_factors": [],
+   "subsequent_case_law": [
+    "CASE:EU-SKYKICK"
+   ],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-BABYDRY",
+   "case_id": "61999CJ0383",
+   "case_number": "C-383/99 P",
+   "name": "Procter & Gamble v OHIM (BABY-DRY)",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2001-09-20",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:61999CJ0383",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Can an unusual combination of descriptive words be registered?"
+   ],
+   "legal_principles": [
+    "A syntactically unusual juxtaposition that isn't a familiar expression can be distinctive as a whole."
+   ],
+   "decision": "Judgment under appeal set aside.",
+   "reasoning_summary": "Later judgments define the threshold more strictly. Never rely on BABY-DRY alone.",
+   "authority_level": "Judgment on appeal: settles the case; persuasive and followed as settled case law.",
+   "applicability_conditions": [
+    "Grammatically unusual combination"
+   ],
+   "distinguishing_factors": [
+    "A combination that follows normal word-building rules"
+   ],
+   "subsequent_case_law": [
+    "CASE:EU-DOUBLEMINT",
+    "CASE:EU-POSTKANTOOR"
+   ],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Paragraphs 43 to 45"
+  },
+  {
+   "id": "CASE:EU-DOUBLEMINT",
+   "case_id": "62001CJ0191",
+   "case_number": "C-191/01 P",
+   "name": "OHIM v Wrigley (DOUBLEMINT)",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2003-10-23",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62001CJ0191",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Must the descriptive use already exist?"
+   ],
+   "legal_principles": [
+    "A sign must be refused if at least one of its possible meanings designates a characteristic of the goods; actual descriptive use isn't required."
+   ],
+   "decision": "Stricter descriptiveness test.",
+   "reasoning_summary": "",
+   "authority_level": "Judgment on appeal: settles the case; persuasive and followed as settled case law.",
+   "applicability_conditions": [
+    "Any plausible descriptive meaning"
+   ],
+   "distinguishing_factors": [
+    "Meaning too vague for the goods"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Paragraph 32"
+  },
+  {
+   "id": "CASE:EU-POSTKANTOOR",
+   "case_id": "61999CJ0363",
+   "case_number": "C-363/99",
+   "name": "KPN v Benelux-Merkenbureau (POSTKANTOOR)",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2004-02-12",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:61999CJ0363",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "When is a compound of descriptive words itself descriptive?"
+   ],
+   "legal_principles": [
+    "A word made of descriptive elements is itself descriptive unless there is a perceptible difference between the word and the sum of its parts.",
+    "That needs an unusual combination, or a word that has acquired its own meaning.",
+    "The existence of synonyms is irrelevant."
+   ],
+   "decision": "Sum-of-parts test.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Compound words"
+   ],
+   "distinguishing_factors": [
+    "Unusual combination",
+    "New meaning in everyday language"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-BIOMILD",
+   "case_id": "62000CJ0265",
+   "case_number": "C-265/00",
+   "name": "Campina Melkunie v Benelux-Merkenbureau (BIOMILD)",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2004-02-12",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62000CJ0265",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Does the test apply to neologisms?"
+   ],
+   "legal_principles": [
+    "A neologism made of descriptive elements is descriptive unless the unusual combination creates an impression far enough from the sum of its parts."
+   ],
+   "decision": "Sum-of-parts test for neologisms.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Coined compounds"
+   ],
+   "distinguishing_factors": [
+    "Unusual combination"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-WINDSURFING",
+   "case_id": "61997CJ0108",
+   "case_number": "C-108/97 and C-109/97",
+   "name": "Windsurfing Chiemsee",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "1999-05-04",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:61997CJ0108",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "How is acquired distinctiveness proved?"
+   ],
+   "legal_principles": [
+    "Acquired distinctiveness is judged on all the evidence: a significant proportion of the relevant public must link the product to one undertaking thanks to the mark.",
+    "Geographical names that may reasonably indicate origin are excluded.",
+    "Surveys are allowed under national rules."
+   ],
+   "decision": "Overall assessment.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Descriptive or geographical sign with real use"
+   ],
+   "distinguishing_factors": [
+    "Short or marginal use"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-KITKAT-UK",
+   "case_id": "62014CJ0215",
+   "case_number": "C-215/14",
+   "name": "Nestlé v Cadbury (Kit Kat)",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2015-09-16",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62014CJ0215",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "How is acquired distinctiveness proved for a sign used with another mark?"
+   ],
+   "legal_principles": [
+    "The applicant must prove that the public perceives the goods, by that sign alone, as coming from one company, even if it was used together with another mark."
+   ],
+   "decision": "Perception of the sign alone counts.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "A weak sign always shown next to a house mark or logo"
+   ],
+   "distinguishing_factors": [],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-KITKAT-EU",
+   "case_id": "62017CJ0084",
+   "case_number": "C-84/17 P, C-85/17 P and C-95/17 P",
+   "name": "Nestlé and Others v Mondelez (Kit Kat)",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2018-07-25",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0084",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Where must acquired distinctiveness be proved for an EU mark?"
+   ],
+   "legal_principles": [
+    "For a sign without inherent distinctiveness across the Union, acquired distinctiveness must be shown throughout that territory; evidence may be grouped, but no part may be left out."
+   ],
+   "decision": "Whole relevant territory.",
+   "reasoning_summary": "",
+   "authority_level": "Judgment on appeal: settles the case; persuasive and followed as settled case law.",
+   "applicability_conditions": [
+    "EU-wide lack of distinctiveness"
+   ],
+   "distinguishing_factors": [
+    "Descriptive only in some languages: the relevant territory is narrower, verify"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Excerpts on the territorial extent of the evidence"
+  },
+  {
+   "id": "CASE:EU-SKYKICK",
+   "case_id": "62018CJ0371",
+   "case_number": "C-371/18",
+   "name": "Sky v SkyKick",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2020-01-29",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62018CJ0371",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Is an over-broad specification invalid?"
+   ],
+   "legal_principles": [
+    "Lack of clarity in the specification isn't a ground of invalidity.",
+    "Filing without any intention to use is bad faith only if the aim was to undermine others or to obtain a right for purposes foreign to a trade mark; it affects only the goods concerned."
+   ],
+   "decision": "Bad faith is limited.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Broad lists of goods that the applicant won't offer"
+   ],
+   "distinguishing_factors": [
+    "Commercial rationale for each item"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part, points 1 and 2"
+  },
+  {
+   "id": "CASE:EU-LINDT",
+   "case_id": "62007CJ0529",
+   "case_number": "C-529/07",
+   "name": "Lindt v Hauswirth",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2009-06-11",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62007CJ0529",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "How is bad faith assessed?"
+   ],
+   "legal_principles": [
+    "Look at all the factors at filing, in particular knowledge of a third party's confusingly similar sign, intention to block it, and the degree of protection of both signs."
+   ],
+   "decision": "Global assessment at the filing date.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Filing after learning of another user"
+   ],
+   "distinguishing_factors": [
+    "Own earlier use or legitimate purpose"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-MATRATZEN",
+   "case_id": "62004CJ0421",
+   "case_number": "C-421/04",
+   "name": "Matratzen Concord v Hukla",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2006-03-09",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62004CJ0421",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Can a word descriptive in another Member State be a national mark?"
+   ],
+   "legal_principles": [
+    "A word descriptive in another Member State's language can be a national mark, unless the relevant public of the registering State can identify its meaning."
+   ],
+   "decision": "National perception decides.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "National marks only"
+   ],
+   "distinguishing_factors": [
+    "EU marks: art. 7(2) EUTMR",
+    "Professional or multilingual public"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-HANSSON",
+   "case_id": "62017CJ0705",
+   "case_number": "C-705/17",
+   "name": "Patent- och registreringsverket v Hansson",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2019-06-12",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0705",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Can a descriptive element be ignored in the comparison?"
+   ],
+   "legal_principles": [
+    "Overlap in a weak or descriptive element will often not lead to confusion, but confusion can't be excluded in advance.",
+    "National rules can't remove a disclaimed element from the global assessment."
+   ],
+   "decision": "No automatic neutralisation.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "Signs that share a descriptive element"
+   ],
+   "distinguishing_factors": [
+    "Identical goods and strong overall similarity"
+   ],
+   "subsequent_case_law": [
+    "CASE:EU-PRIMART"
+   ],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Paragraph 55 and operative part"
+  },
+  {
+   "id": "CASE:EU-PRIMART",
+   "case_id": "62018CJ0702",
+   "case_number": "C-702/18 P",
+   "name": "Primart v EUIPO",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2020-06-18",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62018CJ0702",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Can weak distinctiveness of the earlier mark be argued before the General Court?"
+   ],
+   "legal_principles": [
+    "Overlap in an element that is weakly distinctive for the goods doesn't often lead to confusion."
+   ],
+   "decision": "Judgment set aside; case referred back.",
+   "reasoning_summary": "",
+   "authority_level": "Judgment on appeal: settles the case; persuasive and followed as settled case law.",
+   "applicability_conditions": [
+    "Weak common element"
+   ],
+   "distinguishing_factors": [],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Paragraphs 47 and 53, start of the operative part"
+  },
+  {
+   "id": "CASE:EU-LUNAPARK",
+   "case_id": "62024CJ0452",
+   "case_number": "C-452/24",
+   "name": "Lunapark Scandinavia v Hardeco Finland",
+   "court": "Court of Justice of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2025-08-01",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62024CJ0452",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Reference for a preliminary ruling",
+   "material_facts": [],
+   "legal_questions": [
+    "Can national law bar a claim for passivity outside the directive?"
+   ],
+   "legal_principles": [
+    "Outside the directive's acquiescence rules, national general principles can't extinguish the owner's right to prohibit a confusing sign."
+   ],
+   "decision": "Acquiescence is exhaustively regulated.",
+   "reasoning_summary": "",
+   "authority_level": "Preliminary ruling: binding interpretation of EU law. Decided under earlier legislation; the mapping to the current article is this plugin's inference.",
+   "applicability_conditions": [
+    "The other side has waited a long time"
+   ],
+   "distinguishing_factors": [
+    "The five-year rule of the directive is met"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Operative part"
+  },
+  {
+   "id": "CASE:EU-OPENAI",
+   "case_id": "62025TJ0555",
+   "case_number": "T-555/25",
+   "name": "OpenAI v EUIPO (OPENAI)",
+   "court": "General Court of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2026-07-15",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62025TJ0555",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Action against a Board of Appeal decision",
+   "material_facts": [],
+   "legal_questions": [
+    "Is an ordinary word joined to AI descriptive for AI software and services?"
+   ],
+   "legal_principles": [
+    "'AI' is the widely known abbreviation of artificial intelligence.",
+    "A word joined to 'AI' is descriptive when both parts are easily recognised, the order follows ordinary grammar and nothing unusual makes it more than the sum of its parts.",
+    "Earlier registrations accepted by EUIPO examiners don't bind the Boards or the Court."
+   ],
+   "decision": "Action dismissed: the EU word mark application was refused.",
+   "reasoning_summary": "",
+   "authority_level": "Judgment of the General Court: persuasive beyond the case. Check whether an appeal was lodged.",
+   "applicability_conditions": [
+    "Recognisable word joined to AI",
+    "Software or AI-based services"
+   ],
+   "distinguishing_factors": [
+    "English adjective plus noun, not an Italian noun with a fused final letter",
+    "No finding on acquired distinctiveness read"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_CURRENT",
+   "read_scope": "Paragraphs 26, 37, 38, 47, 73 to 78"
+  },
+  {
+   "id": "CASE:EU-AIPIX",
+   "case_id": "62025TJ0632",
+   "case_number": "T-632/25",
+   "name": "Xaipix v EUIPO (Aipix v VAPIX)",
+   "court": "General Court of the EU",
+   "jurisdiction": "EU",
+   "decision_date": "2026-09-02",
+   "official_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62025TJ0632",
+   "read_channel": "OFFICIAL",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Action against a Board of Appeal decision, opposition",
+   "material_facts": [],
+   "legal_questions": [
+    "Does a descriptive 'ai' prefix keep two signs apart?"
+   ],
+   "legal_principles": [
+    "The Board had held that a descriptive 'ai' element has only a limited effect on the comparison of the signs."
+   ],
+   "decision": "Header and paragraphs 18 and 29 read; outcome reported by the research agent as a dismissal.",
+   "reasoning_summary": "",
+   "authority_level": "Judgment of the General Court: persuasive beyond the case. Check whether an appeal was lodged.",
+   "applicability_conditions": [
+    "Signs that differ by a descriptive AI element"
+   ],
+   "distinguishing_factors": [
+    "The shared part was distinctive, unlike a shared descriptive part"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "REQUIRES_VERIFICATION",
+   "read_scope": "Header, paragraphs 18 and 29"
+  },
+  {
+   "id": "CASE:US-BOOKING",
+   "case_id": "19-46",
+   "case_number": "19-46",
+   "name": "USPTO v. Booking.com",
+   "court": "US Supreme Court",
+   "jurisdiction": "US",
+   "decision_date": "2020-06-30",
+   "official_source": "https://www.law.cornell.edu/supremecourt/text/19-46",
+   "read_channel": "REPRODUCTION",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Certiorari",
+   "material_facts": [],
+   "legal_questions": [
+    "Is generic.com always generic?"
+   ],
+   "legal_principles": [
+    "A generic word plus .com is generic only if consumers perceive the whole as the name of a class; there is no automatic rule."
+   ],
+   "decision": "Per se rule rejected.",
+   "reasoning_summary": "",
+   "authority_level": "Binding on all US federal courts",
+   "applicability_conditions": [
+    "Generic word with a technical add-on"
+   ],
+   "distinguishing_factors": [
+    "Consumer perception evidence missing"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_HISTORICAL",
+   "read_scope": "Opinion in the Cornell reproduction, read through a summary"
+  },
+  {
+   "id": "CASE:US-JACKDANIELS",
+   "case_id": "22-148",
+   "case_number": "22-148",
+   "name": "Jack Daniel's v. VIP Products",
+   "court": "US Supreme Court",
+   "jurisdiction": "US",
+   "decision_date": "2023-06-08",
+   "official_source": "https://www.law.cornell.edu/supremecourt/text/22-148",
+   "read_channel": "REPRODUCTION",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Certiorari",
+   "material_facts": [],
+   "legal_questions": [
+    "Does the expressive-works test apply to use as a source identifier?"
+   ],
+   "legal_principles": [
+    "No special threshold protects parody when the sign is used as a source identifier; the ordinary confusion test applies."
+   ],
+   "decision": "Vacated and remanded.",
+   "reasoning_summary": "",
+   "authority_level": "Binding on all US federal courts",
+   "applicability_conditions": [
+    "Parody names used as brands"
+   ],
+   "distinguishing_factors": [
+    "Non-trade-mark expressive use"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_HISTORICAL",
+   "read_scope": "Opinion in the Cornell reproduction, read through a summary"
+  },
+  {
+   "id": "CASE:US-ABITRON",
+   "case_id": "21-1043",
+   "case_number": "21-1043",
+   "name": "Abitron v. Hetronic",
+   "court": "US Supreme Court",
+   "jurisdiction": "US",
+   "decision_date": "2023-06-29",
+   "official_source": "https://www.law.cornell.edu/supremecourt/text/21-1043",
+   "read_channel": "REPRODUCTION",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Certiorari",
+   "material_facts": [],
+   "legal_questions": [
+    "Do the infringement provisions reach foreign conduct?"
+   ],
+   "legal_principles": [
+    "The infringement provisions aren't extraterritorial; use in commerce inside the US is the dividing line."
+   ],
+   "decision": "Vacated and remanded.",
+   "reasoning_summary": "",
+   "authority_level": "Binding on all US federal courts",
+   "applicability_conditions": [
+    "Cross-border sales"
+   ],
+   "distinguishing_factors": [],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_HISTORICAL",
+   "read_scope": "Opinion in the Cornell reproduction, read through a summary"
+  },
+  {
+   "id": "CASE:US-TWOPESOS",
+   "case_id": "505 U.S. 763",
+   "case_number": "505 U.S. 763",
+   "name": "Two Pesos v. Taco Cabana",
+   "court": "US Supreme Court",
+   "jurisdiction": "US",
+   "decision_date": "1992-06-26",
+   "official_source": "https://www.law.cornell.edu/supremecourt/text/505/763",
+   "read_channel": "REPRODUCTION",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Certiorari",
+   "material_facts": [],
+   "legal_questions": [
+    "Does trade dress need secondary meaning?"
+   ],
+   "legal_principles": [
+    "Inherently distinctive trade dress is protected without secondary meaning."
+   ],
+   "decision": "Affirmed.",
+   "reasoning_summary": "",
+   "authority_level": "Binding on all US federal courts",
+   "applicability_conditions": [
+    "Restaurant or service environment"
+   ],
+   "distinguishing_factors": [
+    "Product design"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_HISTORICAL",
+   "read_scope": "Opinion in the Cornell reproduction, read through a summary"
+  },
+  {
+   "id": "CASE:US-WALMART",
+   "case_id": "529 U.S. 205",
+   "case_number": "529 U.S. 205",
+   "name": "Wal-Mart v. Samara Brothers",
+   "court": "US Supreme Court",
+   "jurisdiction": "US",
+   "decision_date": "2000-03-22",
+   "official_source": "https://www.law.cornell.edu/supremecourt/text/529/205",
+   "read_channel": "REPRODUCTION",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Certiorari",
+   "material_facts": [],
+   "legal_questions": [
+    "Can product design be inherently distinctive?"
+   ],
+   "legal_principles": [
+    "Product design is protected only with secondary meaning."
+   ],
+   "decision": "Reversed.",
+   "reasoning_summary": "",
+   "authority_level": "Binding on all US federal courts",
+   "applicability_conditions": [
+    "Product appearance"
+   ],
+   "distinguishing_factors": [
+    "Packaging or environment"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_HISTORICAL",
+   "read_scope": "Opinion in the Cornell reproduction, read through a summary"
+  },
+  {
+   "id": "CASE:US-SLEEKCRAFT",
+   "case_id": "599 F.2d 341",
+   "case_number": "599 F.2d 341",
+   "name": "AMF v. Sleekcraft Boats",
+   "court": "US Court of Appeals, Ninth Circuit",
+   "jurisdiction": "US",
+   "decision_date": null,
+   "official_source": "https://law.resource.org/pub/us/case/reporter/F2/599/599.F2d.341.76-1744.html",
+   "read_channel": "REPRODUCTION",
+   "last_verified_at": "2026-12-17",
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Which factors show confusion?"
+   ],
+   "legal_principles": [
+    "Eight factors: strength, proximity of goods, similarity, actual confusion, channels, degree of care, intent, likelihood of expansion."
+   ],
+   "decision": "Factor list of the Ninth Circuit.",
+   "reasoning_summary": "",
+   "authority_level": "Binding in the Ninth Circuit only",
+   "applicability_conditions": [
+    "Forum in the Ninth Circuit"
+   ],
+   "distinguishing_factors": [
+    "Other circuits use their own lists"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "VERIFIED_HISTORICAL",
+   "read_scope": "Section V, list of factors"
+  },
+  {
+   "id": "CASE:US-POLAROID",
+   "case_id": "287 F.2d 492",
+   "case_number": "287 F.2d 492",
+   "name": "Polaroid v. Polarad Electronics",
+   "court": "US Court of Appeals, Second Circuit",
+   "jurisdiction": "US",
+   "decision_date": null,
+   "official_source": "https://www.courtlistener.com/opinion/8950832/polaroid-corp-v-polarad-electronics-corp/",
+   "read_channel": "NONE",
+   "last_verified_at": null,
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Which factors show confusion?"
+   ],
+   "legal_principles": [
+    "Source of the Second Circuit's factor list. Contents not read."
+   ],
+   "decision": "Not read.",
+   "reasoning_summary": "",
+   "authority_level": "Binding in the Second Circuit only",
+   "applicability_conditions": [
+    "Forum in the Second Circuit"
+   ],
+   "distinguishing_factors": [
+    "Other circuits use their own lists"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "REQUIRES_VERIFICATION",
+   "read_scope": "Not read: the page did not load"
+  },
+  {
+   "id": "CASE:US-DUPONT",
+   "case_id": "476 F.2d 1357",
+   "case_number": "476 F.2d 1357",
+   "name": "In re E.I. du Pont de Nemours",
+   "court": "US Court of Customs and Patent Appeals",
+   "jurisdiction": "US",
+   "decision_date": null,
+   "official_source": "",
+   "read_channel": "NONE",
+   "last_verified_at": null,
+   "procedural_context": "Appeal",
+   "material_facts": [],
+   "legal_questions": [
+    "Which factors does the USPTO use?"
+   ],
+   "legal_principles": [
+    "Source of the factor list applied to registration disputes. Contents not read."
+   ],
+   "decision": "Not read.",
+   "reasoning_summary": "",
+   "authority_level": "Applied by the USPTO and TTAB: verify",
+   "applicability_conditions": [
+    "USPTO examination and TTAB"
+   ],
+   "distinguishing_factors": [
+    "Infringement in the regional circuits"
+   ],
+   "subsequent_case_law": [],
+   "verification_status": "REQUIRES_VERIFICATION",
+   "read_scope": "Not read: access refused"
+  }
+ ]
+}

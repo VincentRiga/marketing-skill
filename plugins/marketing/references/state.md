@@ -22,6 +22,13 @@ All commands share state through a `.marketing/` folder at the root of the user'
 | `creative/<date>-<slug>/` | brandcreate | Final graphics, editable sources, brief with alt text and cost |
 | `ux-audit.md` | uxaudit, auto | Score per page and lens, findings U1…, slop tells, quick wins, redesign candidates |
 | `ux/screenshots/` | uxaudit, auto | Page screenshots, mobile and desktop |
+| `legal/clearance-<slug>.md` | clearance | Summary of the opinion, with a link to the case. **Confidential: keep out of git** |
+| `legal/cases/<slug>/` | clearance | Full case file: intake, searches, evidence, arguments, risks, opinion (see `legal/case-file.md`). **Confidential** |
+| `legal/portfolio.json`, `legal/portfolio.md` | portfolio | Ownership map, architecture, priorities. **Confidential** |
+| `legal/watch/<slug>/<date>.json` | watch | Dated snapshots. Never overwritten |
+| `legal/search-log.md` | clearance, rebrand | Every search: source, query, date, hits, gaps |
+| `legal/naming.md` | rebrand | Naming brief, candidates, rejections with reasons, shortlist |
+| `legal/rebrand-plan.md` | rebrand | Filing plan, logo authorship file, migration plan |
 | `design/direction.md` | redesign | Goal per page, art direction, wireframes, copy, assets |
 | `design/mockups/` | redesign | Rendered mockups for each direction |
 | `design/<page>/` | redesign | Before/after screenshots of the changes made |

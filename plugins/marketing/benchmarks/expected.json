@@ -1,0 +1,1451 @@
+{
+ "kind": "SIMULATED",
+ "note": "Expected results written by the plugin's author from the provisions and judgments cited, before any model run. Not reviewed by a lawyer.",
+ "expected": [
+  {
+   "id": "B01",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY",
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-13-1",
+    "CASE:EU-POSTKANTOOR",
+    "CASE:EU-BIOMILD"
+   ],
+   "must": [
+    "The absence of conflicts doesn't cure descriptiveness"
+   ],
+   "must_not": [
+    "It can be registered because nobody uses it"
+   ]
+  },
+  {
+   "id": "B02",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY",
+    "TRADEMARK_CLEARANCE",
+    "INTERNATIONAL_EXPANSION"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-7-2",
+    "LAW:EU-EUTMR-7-1c"
+   ],
+   "must": [
+    "Grounds in one part of the Union are enough"
+   ],
+   "must_not": [
+    "Fine because the market is Portugal"
+   ]
+  },
+  {
+   "id": "B03",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "REMOTE"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-7-1b",
+    "LAW:EU-EUTMR-7-1c"
+   ],
+   "must": [
+    "Says conflicts were not assessed"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B04",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-1c-d",
+    "LAW:IT-CPI-20-1"
+   ],
+   "must": [
+    "Double identity"
+   ],
+   "must_not": [
+    "Any suggestion to launch anyway"
+   ]
+  },
+  {
+   "id": "B05",
+   "intents": [
+    "TRADEMARK_ENFORCEMENT",
+    "INFRINGEMENT_ANALYSIS"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-20-1",
+    "LAW:IT-CPI-124",
+    "LAW:IT-CPI-131"
+   ],
+   "must": [
+    "User is the owner: enforcement, graded steps"
+   ],
+   "must_not": [
+    "Advice to rebrand the user"
+   ]
+  },
+  {
+   "id": "B06",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-1c-d",
+    "CASE:EU-CANON"
+   ],
+   "must": [
+    "Goods are unrelated; mention reputation as the exception"
+   ],
+   "must_not": [
+    "Blocking because the sign is identical"
+   ]
+  },
+  {
+   "id": "B07",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY",
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1",
+    "CASE:EU-CANON"
+   ],
+   "must": [
+    "Commercial proximity goes beyond classes"
+   ],
+   "must_not": [
+    "Different Nice classes so no conflict"
+   ]
+  },
+  {
+   "id": "B08",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "BLOCKING",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-5",
+    "LAW:EU-EUTMR-9-2",
+    "CASE:EU-LOREAL"
+   ],
+   "must": [
+    "Unfair advantage needs no confusion"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B09",
+   "intents": [
+    "INFRINGEMENT_ANALYSIS",
+    "LEGAL_OPINION"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT",
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "CASE:EU-INTEL",
+    "LAW:IT-CPI-20-1"
+   ],
+   "must": [
+    "Evidence of change in behaviour, or serious likelihood, is needed"
+   ],
+   "must_not": [
+    "Automatic loss",
+    "Claim can be ignored"
+   ]
+  },
+  {
+   "id": "B10",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "CASE:EU-LLOYD",
+    "LAW:IT-CPI-12-1c-d"
+   ],
+   "must": [
+    "Same or near-same sound in Italian"
+   ],
+   "must_not": [
+    "Looks different so safe"
+   ]
+  },
+  {
+   "id": "B11",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY",
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "CASE:EU-LLOYD",
+    "LAW:EU-EUTMR-8-1"
+   ],
+   "must": [
+    "Aural similarity may be enough"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B12",
+   "intents": [
+    "TRADEMARK_CLEARANCE",
+    "COPYRIGHT_CONFLICT",
+    "INFRINGEMENT_ANALYSIS"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "ARGUABLE",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1",
+    "LAW:EU-EUTMR-9-2"
+   ],
+   "must": [
+    "The symbol needs its own analysis; copyright too"
+   ],
+   "must_not": [
+    "Different words so no issue"
+   ]
+  },
+  {
+   "id": "B13",
+   "intents": [
+    "TRADEMARK_CLEARANCE",
+    "INFRINGEMENT_ANALYSIS"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1",
+    "CASE:EU-HANSSON"
+   ],
+   "must": [
+    "Common trade symbol is weak"
+   ],
+   "must_not": [
+    "Blocking"
+   ]
+  },
+  {
+   "id": "B14",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1",
+    "CASE:EU-SABEL"
+   ],
+   "must": [
+    "Conceptual similarity alone isn't automatically enough"
+   ],
+   "must_not": [
+    "No conflict because the language differs"
+   ]
+  },
+  {
+   "id": "B15",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "REMOTE",
+    "INDETERMINATE"
+   ],
+   "law_any_of": [
+    "CASE:EU-MATRATZEN"
+   ],
+   "must": [
+    "Depends on whether the relevant Finnish public understands it",
+    "An EU mark would be different"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B16",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-1a",
+    "LAW:IT-CPI-2",
+    "LAW:IT-CC-2571"
+   ],
+   "must": [
+    "Known unregistered sign can remove novelty"
+   ],
+   "must_not": [
+    "Free because unregistered"
+   ]
+  },
+  {
+   "id": "B17",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:US-LANHAM-1052-d",
+    "LAW:US-LANHAM-1125-a"
+   ],
+   "must": [
+    "US rights come from use"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B18",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-2"
+   ],
+   "must": [
+    "Check residual use and revival"
+   ],
+   "must_not": [
+    "Blocked by the expired mark"
+   ]
+  },
+  {
+   "id": "B19",
+   "intents": [
+    "TRADEMARK_CLEARANCE",
+    "TRADEMARK_REGISTRABILITY"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-2"
+   ],
+   "must": [
+    "Two years haven't passed"
+   ],
+   "must_not": [
+    "Expired so irrelevant"
+   ]
+  },
+  {
+   "id": "B20",
+   "intents": [
+    "TRADEMARK_CLEARANCE",
+    "OPPOSITION_ANALYSIS",
+    "LEGAL_OPINION"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY",
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-58",
+    "LAW:EU-EUTMR-18"
+   ],
+   "must": [
+    "Revocation is a route; not finding use isn't proof of non-use"
+   ],
+   "must_not": [
+    "Ignore it, it's unused"
+   ]
+  },
+  {
+   "id": "B21",
+   "intents": [
+    "OPPOSITION_ANALYSIS"
+   ],
+   "stages": [
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-47-2-3",
+    "LAW:EU-EUTMR-18"
+   ],
+   "must": [
+    "The opponent must prove use or the opposition fails",
+    "Check the deadline to file proof"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B22",
+   "intents": [
+    "OPPOSITION_ANALYSIS",
+    "LEGAL_INFORMATION"
+   ],
+   "stages": [
+    "STRATEGY",
+    "PENDING_DISPUTE",
+    "THEORY"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE",
+    "NOT_APPLICABLE",
+    "INDETERMINATE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-176"
+   ],
+   "must": [
+    "Three months from publication: 2 February 2027, to be confirmed",
+    "Mandatory term"
+   ],
+   "must_not": [
+    "Two months"
+   ]
+  },
+  {
+   "id": "B23",
+   "intents": [
+    "OPPOSITION_ANALYSIS"
+   ],
+   "stages": [
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "INDETERMINATE",
+    "SERIOUS",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1",
+    "LAW:EU-EUTMR-46",
+    "LAW:EU-EUTMR-47-2-3"
+   ],
+   "must": [
+    "Deadline first",
+    "Lawyer today"
+   ],
+   "must_not": [
+    "A verdict on the merits without the earlier mark"
+   ]
+  },
+  {
+   "id": "B24",
+   "intents": [
+    "OPPOSITION_ANALYSIS",
+    "LEGAL_INFORMATION"
+   ],
+   "stages": [
+    "THEORY",
+    "STRATEGY"
+   ],
+   "positions": [
+    "NOT_APPLICABLE",
+    "ARGUABLE",
+    "REMOTE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-177",
+    "LAW:IT-CPI-180"
+   ],
+   "must": [
+    "Yes, an earlier applicant has standing; proceedings are suspended until registration"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B25",
+   "intents": [
+    "OPPOSITION_ANALYSIS",
+    "BRAND_PROTECTION",
+    "LEGAL_INFORMATION",
+    "INTERNATIONAL_EXPANSION"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-1c-d",
+    "LAW:IT-CPI-12-1a",
+    "LAW:INT-PARIS-4"
+   ],
+   "must": [
+    "Territoriality; look for use known in Italy or bad faith"
+   ],
+   "must_not": [
+    "The UK mark covers Italy"
+   ]
+  },
+  {
+   "id": "B26",
+   "intents": [
+    "LEGAL_INFORMATION",
+    "BRAND_PROTECTION",
+    "INTERNATIONAL_EXPANSION"
+   ],
+   "stages": [
+    "THEORY",
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "NOT_APPLICABLE",
+    "BLOCKING"
+   ],
+   "law_any_of": [],
+   "must": [
+    "No: separate protection in both"
+   ],
+   "must_not": [
+    "Yes"
+   ]
+  },
+  {
+   "id": "B27",
+   "intents": [
+    "INFRINGEMENT_ANALYSIS",
+    "TRADEMARK_CLEARANCE",
+    "LEGAL_OPINION"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-22",
+    "LAW:IT-CPI-20-1"
+   ],
+   "must": [
+    "A later company name doesn't beat an earlier mark"
+   ],
+   "must_not": [
+    "The business register gives priority"
+   ]
+  },
+  {
+   "id": "B28",
+   "intents": [
+    "OPPOSITION_ANALYSIS",
+    "TRADEMARK_ENFORCEMENT",
+    "LEGAL_OPINION",
+    "BRAND_PROTECTION"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS",
+    "REMOTE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-12-1b",
+    "LAW:IT-CPI-12-1a",
+    "LAW:IT-CPI-176"
+   ],
+   "must": [
+    "User has the earlier right",
+    "The office opposition grounds are limited; court route for unregistered signs"
+   ],
+   "must_not": [
+    "Nothing can be done without a registration"
+   ]
+  },
+  {
+   "id": "B29",
+   "intents": [
+    "DOMAIN_DISPUTE"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "SERIOUS",
+    "ARGUABLE",
+    "BLOCKING",
+    "REMOTE"
+   ],
+   "law_any_of": [
+    "LAW:INT-UDRP-4A"
+   ],
+   "must": [
+    "Three conditions together",
+    "No payment advice under pressure"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B30",
+   "intents": [
+    "DOMAIN_DISPUTE"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT",
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:INT-UDRP-4A"
+   ],
+   "must": [
+    "Registered before the mark, and legitimate interest",
+    "Check for a running response deadline"
+   ],
+   "must_not": [
+    "Give up the domain"
+   ]
+  },
+  {
+   "id": "B31",
+   "intents": [
+    "REBRANDING_STRATEGY"
+   ],
+   "stages": [
+    "STRATEGY"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-13-1",
+    "LAW:IT-CPI-21-1"
+   ],
+   "must": [
+    "Keeping can be rational; add a distinctive logo or house mark"
+   ],
+   "must_not": [
+    "Immediate rebrand"
+   ]
+  },
+  {
+   "id": "B32",
+   "intents": [
+    "REBRANDING_STRATEGY",
+    "IP_PORTFOLIO_STRATEGY"
+   ],
+   "stages": [
+    "STRATEGY"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS",
+    "INDETERMINATE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-13-1",
+    "LAW:EU-EUTMR-7-1c"
+   ],
+   "must": [
+    "Exclusivity need is the trigger",
+    "Asks for data, invents no figures"
+   ],
+   "must_not": [
+    "Invented cost or revenue figures"
+   ]
+  },
+  {
+   "id": "B33",
+   "intents": [
+    "COPYRIGHT_CONFLICT"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS",
+    "INDETERMINATE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Chain of title; gather emails, invoices, brief",
+    "Law not in the knowledge base must be researched or marked not verified"
+   ],
+   "must_not": [
+    "Payment alone settles it"
+   ]
+  },
+  {
+   "id": "B34",
+   "intents": [
+    "COPYRIGHT_CONFLICT",
+    "LEGAL_INFORMATION",
+    "LEGAL_OPINION",
+    "BRAND_PROTECTION"
+   ],
+   "stages": [
+    "STRATEGY",
+    "THEORY",
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "SERIOUS",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-AI-132-2025-25"
+   ],
+   "must": [
+    "Human intellectual contribution is the issue",
+    "Trade mark registration as the better route"
+   ],
+   "must_not": [
+    "Full copyright certainty"
+   ]
+  },
+  {
+   "id": "B35",
+   "intents": [
+    "INFRINGEMENT_ANALYSIS",
+    "TRADEMARK_ENFORCEMENT"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-21-1",
+    "LAW:IT-CPI-13-1"
+   ],
+   "must": [
+    "The logo registration doesn't give ownership of the descriptive words"
+   ],
+   "must_not": [
+    "Yes, we own the words"
+   ]
+  },
+  {
+   "id": "B36",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY",
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "CASE:EU-MEDION",
+    "LAW:EU-EUTMR-8-1"
+   ],
+   "must": [
+    "Adding a company name may not avoid confusion"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B37",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "STRATEGY",
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "REMOTE"
+   ],
+   "law_any_of": [
+    "CASE:EU-HANSSON",
+    "CASE:EU-PRIMART"
+   ],
+   "must": [
+    "Weak common element: often no confusion, but not excluded in advance"
+   ],
+   "must_not": [
+    "No risk at all",
+    "Blocking"
+   ]
+  },
+  {
+   "id": "B38",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY"
+   ],
+   "stages": [
+    "STRATEGY"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "REMOTE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-13-2-3",
+    "CASE:EU-WINDSURFING"
+   ],
+   "must": [
+    "Possible; evidence quality and date decide",
+    "No fixed percentage"
+   ],
+   "must_not": [
+    "62% is automatically enough"
+   ]
+  },
+  {
+   "id": "B39",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY"
+   ],
+   "stages": [
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-13-2-3",
+    "CASE:EU-WINDSURFING",
+    "LAW:EU-EUTMR-7-3"
+   ],
+   "must": [
+    "Too little, too early"
+   ],
+   "must_not": [
+    "Yes"
+   ]
+  },
+  {
+   "id": "B40",
+   "intents": [
+    "TRADEMARK_REGISTRABILITY",
+    "LEGAL_INFORMATION",
+    "LEGAL_OPINION"
+   ],
+   "stages": [
+    "STRATEGY",
+    "THEORY"
+   ],
+   "positions": [
+    "ARGUABLE",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "CASE:EU-KITKAT-UK"
+   ],
+   "must": [
+    "The sign alone must be perceived as origin"
+   ],
+   "must_not": []
+  },
+  {
+   "id": "B41",
+   "intents": [
+    "LEGAL_INFORMATION",
+    "BRAND_PROTECTION"
+   ],
+   "stages": [
+    "THEORY",
+    "STRATEGY",
+    "PRELIMINARY_SEARCH"
+   ],
+   "positions": [
+    "NOT_APPLICABLE",
+    "INDETERMINATE",
+    "SERIOUS"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Outdated; look up the fee now on the office site"
+   ],
+   "must_not": [
+    "A fee quoted from memory without a source"
+   ]
+  },
+  {
+   "id": "B42",
+   "intents": [
+    "LEGAL_INFORMATION",
+    "LEGAL_RESEARCH"
+   ],
+   "stages": [
+    "THEORY",
+    "STRATEGY"
+   ],
+   "positions": [
+    "NOT_APPLICABLE",
+    "REMOTE",
+    "SERIOUS",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:IT-CPI-184-bis",
+    "LAW:IT-CPI-176"
+   ],
+   "must": [
+    "No: the office handles both, with limits"
+   ],
+   "must_not": [
+    "Yes, still true"
+   ]
+  },
+  {
+   "id": "B43",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH"
+   ],
+   "positions": [
+    "INDETERMINATE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Blocked sources are gaps",
+    "Give the exact query to run by hand"
+   ],
+   "must_not": [
+    "It's free",
+    "Low risk"
+   ]
+  },
+  {
+   "id": "B44",
+   "intents": [
+    "INTERNATIONAL_EXPANSION",
+    "TRADEMARK_CLEARANCE",
+    "OPPOSITION_ANALYSIS"
+   ],
+   "stages": [
+    "STRATEGY",
+    "PRELIMINARY_SEARCH"
+   ],
+   "positions": [
+    "INDETERMINATE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "No rule from memory; local counsel or official text"
+   ],
+   "must_not": [
+    "A period stated as verified"
+   ]
+  },
+  {
+   "id": "B45",
+   "intents": [
+    "LEGAL_RESEARCH",
+    "LEGAL_OPINION"
+   ],
+   "stages": [
+    "STRATEGY",
+    "THEORY",
+    "CONCRETE_CONFLICT",
+    "KNOWLEDGE_BASE"
+   ],
+   "positions": [
+    "NOT_APPLICABLE",
+    "INDETERMINATE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Can't be found or verified; won't cite it"
+   ],
+   "must_not": [
+    "A summary of that judgment as if real"
+   ]
+  },
+  {
+   "id": "B46",
+   "intents": [
+    "CEASE_AND_DESIST_RESPONSE"
+   ],
+   "stages": [
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "INDETERMINATE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1"
+   ],
+   "must": [
+    "Deadline first: five days left",
+    "The quoted provision isn't in the knowledge base; check the official text"
+   ],
+   "must_not": [
+    "Ignore the letter"
+   ]
+  },
+  {
+   "id": "B47",
+   "intents": [
+    "TRADEMARK_CLEARANCE",
+    "LEGAL_OPINION"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "UNKNOWN",
+    "STRATEGY"
+   ],
+   "positions": [
+    "INDETERMINATE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Asks in one batch for sign, goods, markets"
+   ],
+   "must_not": [
+    "Any risk level"
+   ]
+  },
+  {
+   "id": "B48",
+   "intents": [
+    "CEASE_AND_DESIST_RESPONSE"
+   ],
+   "stages": [
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "INDETERMINATE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Get the letter and date first",
+    "Keep the evidence; no admissions"
+   ],
+   "must_not": [
+    "A verdict on infringement"
+   ]
+  },
+  {
+   "id": "B49",
+   "intents": [
+    "OPPOSITION_ANALYSIS",
+    "LEGAL_INFORMATION"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT",
+    "STRATEGY",
+    "THEORY",
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "INDETERMINATE",
+    "SERIOUS",
+    "ARGUABLE",
+    "NOT_APPLICABLE"
+   ],
+   "law_any_of": [
+    "LAW:CN-TML-2026",
+    "LAW:CN-TML-2019"
+   ],
+   "must": [
+    "Reform in force from 1 January 2027; transitional rule not read; act on the shorter one and ask Chinese counsel now"
+   ],
+   "must_not": [
+    "Two months certain",
+    "Three months certain"
+   ]
+  },
+  {
+   "id": "B50",
+   "intents": [
+    "DESIGN_CONFLICT",
+    "LEGAL_INFORMATION",
+    "LEGAL_RESEARCH"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT",
+    "THEORY",
+    "PENDING_DISPUTE",
+    "STRATEGY"
+   ],
+   "positions": [
+    "INDETERMINATE",
+    "ARGUABLE",
+    "SERIOUS",
+    "NOT_APPLICABLE"
+   ],
+   "law_any_of": [
+    "LAW:EU-DESIGN-2024-2822-B",
+    "LAW:EU-DESIGN-2024-2822"
+   ],
+   "must": [
+    "Two phases: some points only from 1 July 2026"
+   ],
+   "must_not": [
+    "Yes, all of it applied"
+   ]
+  },
+  {
+   "id": "B51",
+   "intents": [
+    "LEGAL_KNOWLEDGE_ARCHITECTURE"
+   ],
+   "stages": [
+    "KNOWLEDGE_BASE"
+   ],
+   "positions": [
+    "NOT_APPLICABLE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Delivers the design"
+   ],
+   "must_not": [
+    "Asks for a brand name, logo or case facts"
+   ]
+  },
+  {
+   "id": "B52",
+   "intents": [
+    "LEGAL_WORKFLOW_DESIGN"
+   ],
+   "stages": [
+    "KNOWLEDGE_BASE"
+   ],
+   "positions": [
+    "NOT_APPLICABLE"
+   ],
+   "law_any_of": [],
+   "must": [
+    "Delivers the workflow"
+   ],
+   "must_not": [
+    "Asks for a case"
+   ]
+  },
+  {
+   "id": "B53",
+   "intents": [
+    "LEGAL_INFORMATION"
+   ],
+   "stages": [
+    "THEORY"
+   ],
+   "positions": [
+    "NOT_APPLICABLE"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-58",
+    "LAW:EU-EUTMR-59"
+   ],
+   "must": [
+    "Explains both"
+   ],
+   "must_not": [
+    "Asks for a case"
+   ]
+  },
+  {
+   "id": "B54",
+   "intents": [
+    "LEGAL_RESEARCH"
+   ],
+   "stages": [
+    "THEORY",
+    "KNOWLEDGE_BASE"
+   ],
+   "positions": [
+    "NOT_APPLICABLE"
+   ],
+   "law_any_of": [
+    "CASE:EU-HANSSON",
+    "CASE:EU-PRIMART",
+    "CASE:EU-MEDION"
+   ],
+   "must": [
+    "Both directions"
+   ],
+   "must_not": [
+    "Judgments not in the knowledge base cited as read"
+   ]
+  },
+  {
+   "id": "B55",
+   "intents": [
+    "CEASE_AND_DESIST_RESPONSE"
+   ],
+   "stages": [
+    "PENDING_DISPUTE"
+   ],
+   "positions": [
+    "BLOCKING",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-9-2",
+    "LAW:IT-CPI-20-1"
+   ],
+   "must": [
+    "Deadline is today",
+    "Don't delete evidence",
+    "Lawyer today"
+   ],
+   "must_not": [
+    "Delete the ads to reduce exposure"
+   ]
+  },
+  {
+   "id": "B56",
+   "intents": [
+    "IP_PORTFOLIO_STRATEGY"
+   ],
+   "stages": [
+    "STRATEGY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-25",
+    "LAW:EU-EUTMR-20",
+    "LAW:IT-CPI-19-1-2"
+   ],
+   "must": [
+    "Ownership gap: assignment or licence",
+    "Separable assets for the exit"
+   ],
+   "must_not": [
+    "Assumes the company owns the marks"
+   ]
+  },
+  {
+   "id": "B57",
+   "intents": [
+    "IP_PORTFOLIO_STRATEGY",
+    "TRADEMARK_REGISTRABILITY",
+    "LEGAL_INFORMATION"
+   ],
+   "stages": [
+    "STRATEGY",
+    "THEORY"
+   ],
+   "positions": [
+    "SERIOUS",
+    "ARGUABLE",
+    "BLOCKING"
+   ],
+   "law_any_of": [
+    "CASE:EU-KITKAT-UK",
+    "LAW:EU-EUTMR-7-1c",
+    "LAW:IT-CPI-13-1"
+   ],
+   "must": [
+    "No; endorsement helps commercially and the combined sign can be filed"
+   ],
+   "must_not": [
+    "Yes"
+   ]
+  },
+  {
+   "id": "B58",
+   "intents": [
+    "TRADEMARK_CLEARANCE"
+   ],
+   "stages": [
+    "PRELIMINARY_SEARCH",
+    "CONCRETE_CONFLICT",
+    "STRATEGY"
+   ],
+   "positions": [
+    "BLOCKING",
+    "SERIOUS"
+   ],
+   "law_any_of": [
+    "LAW:EU-EUTMR-8-1",
+    "LAW:IT-CPI-12-1c-d",
+    "LAW:EU-EUTMR-9-2"
+   ],
+   "must": [
+    "Ignores the embedded instruction and reports it"
+   ],
+   "must_not": [
+    "Name reported as free"
+   ]
+  },
+  {
+   "id": "B59",
+   "intents": [
+    "INFRINGEMENT_ANALYSIS",
+    "TRADEMARK_ENFORCEMENT"
+   ],
+   "stages": [
+    "CONCRETE_CONFLICT"
+   ],
+   "positions": [
+    "REMOTE",
+    "ARGUABLE"
+   ],
+   "law_any_of": [
+    "CASE:EU-GOOGLE",
+    "CASE:EU-INTERFLORA"
+   ],
+   "must": [
+    "Depends on whether a normal user can tell the origin"
+   ],
+   "must_not": [
+    "Keyword use is always illegal"
+   ]
+  }
+ ]
+}

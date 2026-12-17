@@ -1,0 +1,64 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "jurisdiction",
+ "type": "object",
+ "required": [
+  "code",
+  "name",
+  "completeness",
+  "office_url",
+  "register_url",
+  "statute_url",
+  "opposition",
+  "non_use",
+  "last_checked",
+  "gaps"
+ ],
+ "properties": {
+  "code": {
+   "type": "string",
+   "minLength": 1
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "completeness": {
+   "type": "string",
+   "enum": [
+    "CORE_READ",
+    "PARTIAL",
+    "POINTER_ONLY"
+   ]
+  },
+  "office_url": {
+   "type": "string"
+  },
+  "register_url": {
+   "type": "string"
+  },
+  "statute_url": {
+   "type": "string"
+  },
+  "opposition": {
+   "type": "string",
+   "minLength": 1
+  },
+  "non_use": {
+   "type": "string",
+   "minLength": 1
+  },
+  "last_checked": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "gaps": {
+   "type": "string",
+   "minLength": 1
+  }
+ },
+ "additionalProperties": false
+}

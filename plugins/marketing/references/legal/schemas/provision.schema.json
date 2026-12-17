@@ -1,0 +1,195 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "provision",
+ "type": "object",
+ "required": [
+  "id",
+  "jurisdiction",
+  "legal_system",
+  "instrument",
+  "article",
+  "paragraph",
+  "topic",
+  "summary",
+  "official_source",
+  "source_type",
+  "read_channel",
+  "version_date",
+  "effective_from",
+  "effective_until",
+  "last_verified_at",
+  "verification_status",
+  "original_language",
+  "legal_requirements",
+  "exceptions",
+  "burden_of_proof",
+  "legal_consequences",
+  "available_remedies",
+  "related_provisions",
+  "related_case_law",
+  "transitional_provisions",
+  "notes"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^LAW:"
+  },
+  "jurisdiction": {
+   "type": "string",
+   "minLength": 1
+  },
+  "legal_system": {
+   "type": "string",
+   "minLength": 1
+  },
+  "instrument": {
+   "type": "string",
+   "minLength": 1
+  },
+  "article": {
+   "type": "string",
+   "minLength": 1
+  },
+  "paragraph": {
+   "type": "string"
+  },
+  "topic": {
+   "type": "string",
+   "minLength": 1
+  },
+  "summary": {
+   "type": "string",
+   "minLength": 1
+  },
+  "official_source": {
+   "type": "string"
+  },
+  "source_type": {
+   "type": "string",
+   "enum": [
+    "BINDING_STATUTE",
+    "TREATY",
+    "CASE_LAW",
+    "ADMINISTRATIVE_DECISION",
+    "OFFICE_GUIDELINE",
+    "DOCTRINE",
+    "LAW_FIRM",
+    "COMMERCIAL"
+   ]
+  },
+  "read_channel": {
+   "type": "string",
+   "enum": [
+    "OFFICIAL",
+    "REPRODUCTION",
+    "SECONDARY",
+    "NONE"
+   ]
+  },
+  "version_date": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "effective_from": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "effective_until": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "last_verified_at": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "verification_status": {
+   "type": "string",
+   "enum": [
+    "VERIFIED_CURRENT",
+    "VERIFIED_HISTORICAL",
+    "SECONDARY_SOURCE_ONLY",
+    "REQUIRES_VERIFICATION",
+    "SUPERSEDED",
+    "NOT_YET_EFFECTIVE",
+    "UNVERIFIED"
+   ]
+  },
+  "original_language": {
+   "type": "string",
+   "minLength": 1
+  },
+  "legal_requirements": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "exceptions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "burden_of_proof": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "legal_consequences": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "available_remedies": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "related_provisions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "related_case_law": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "transitional_provisions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "notes": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": false
+}

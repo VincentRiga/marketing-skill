@@ -1,0 +1,194 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "intake",
+ "type": "object",
+ "required": [
+  "sign",
+  "opened",
+  "mode",
+  "intents",
+  "stage",
+  "goods_services",
+  "markets",
+  "expansion_markets",
+  "deadlines",
+  "facts",
+  "missing_information"
+ ],
+ "properties": {
+  "sign": {
+   "type": "string",
+   "minLength": 1
+  },
+  "logo": {
+   "type": "string"
+  },
+  "opened": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "mode": {
+   "type": "string",
+   "enum": [
+    "quick",
+    "standard",
+    "deep",
+    "adversarial",
+    "international",
+    "pre-filing"
+   ]
+  },
+  "intents": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "LEGAL_INFORMATION",
+     "LEGAL_OPINION",
+     "LEGAL_RESEARCH",
+     "LEGAL_KNOWLEDGE_ARCHITECTURE",
+     "LEGAL_WORKFLOW_DESIGN",
+     "TRADEMARK_CLEARANCE",
+     "TRADEMARK_REGISTRABILITY",
+     "INFRINGEMENT_ANALYSIS",
+     "OPPOSITION_ANALYSIS",
+     "CEASE_AND_DESIST_RESPONSE",
+     "TRADEMARK_ENFORCEMENT",
+     "BRAND_PROTECTION",
+     "DOMAIN_DISPUTE",
+     "COPYRIGHT_CONFLICT",
+     "DESIGN_CONFLICT",
+     "UNFAIR_COMPETITION",
+     "REBRANDING_STRATEGY",
+     "IP_PORTFOLIO_STRATEGY",
+     "INTERNATIONAL_EXPANSION"
+    ]
+   }
+  },
+  "stage": {
+   "type": "string",
+   "enum": [
+    "UNKNOWN",
+    "THEORY",
+    "KNOWLEDGE_BASE",
+    "PRELIMINARY_SEARCH",
+    "STRATEGY",
+    "CONCRETE_CONFLICT",
+    "PENDING_DISPUTE"
+   ]
+  },
+  "goods_services": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "classes": {
+   "type": "array",
+   "items": {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 45
+   }
+  },
+  "markets": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "expansion_markets": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "owner": {
+   "type": "string"
+  },
+  "budget": {
+   "type": "string"
+  },
+  "first_use": {
+   "type": "string"
+  },
+  "deadlines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "what",
+     "date",
+     "source"
+    ],
+    "properties": {
+     "what": {
+      "type": "string",
+      "minLength": 1
+     },
+     "date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "source": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "facts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "statement",
+     "type",
+     "evidence_ids"
+    ],
+    "properties": {
+     "statement": {
+      "type": "string",
+      "minLength": 1
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "ESTABLISHED_FACT",
+       "USER_STATEMENT",
+       "INFERENCE",
+       "HYPOTHESIS",
+       "MISSING_INFORMATION",
+       "DISPUTED"
+      ]
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "missing_information": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  }
+ },
+ "additionalProperties": false
+}

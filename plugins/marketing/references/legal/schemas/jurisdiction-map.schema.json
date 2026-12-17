@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "jurisdiction-map",
+ "type": "object",
+ "required": [
+  "jurisdictions"
+ ],
+ "properties": {
+  "jurisdictions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "code",
+     "why",
+     "priority",
+     "kb_completeness",
+     "applicable_law",
+     "gaps"
+    ],
+    "properties": {
+     "code": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why": {
+      "type": "string",
+      "minLength": 1
+     },
+     "priority": {
+      "type": "string",
+      "enum": [
+       "CORE",
+       "SECONDARY",
+       "WATCH"
+      ]
+     },
+     "kb_completeness": {
+      "type": "string",
+      "enum": [
+       "CORE_READ",
+       "PARTIAL",
+       "POINTER_ONLY",
+       "NONE"
+      ]
+     },
+     "applicable_law": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "foreseeable_forum": {
+      "type": "string"
+     },
+     "gaps": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}
